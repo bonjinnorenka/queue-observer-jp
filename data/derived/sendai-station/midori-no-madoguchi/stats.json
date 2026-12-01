@@ -2,14 +2,14 @@
   "schema_version": 1,
   "location_id": "sendai-station-midori-no-madoguchi",
   "location_name": "JR仙台駅３階みどりの窓口",
-  "generated_at": "2026-12-01T10:16:12+09:00",
+  "generated_at": "2026-12-01T10:26:11+09:00",
   "observation_days": 76,
   "date_range": {
     "from": "2026-09-17",
     "to": "2026-12-01"
   },
-  "snapshot_count": 7184,
-  "rate_eligible_interval_count": 2523,
+  "snapshot_count": 7185,
+  "rate_eligible_interval_count": 2524,
   "censored_interval_count": 3570,
   "weekday_hours": [
     {
@@ -483,14 +483,14 @@
     {
       "weekday": 2,
       "hour": 10,
-      "rate_per_hour": 88.14,
-      "median_rate_per_hour": 84,
-      "interval_count": 37,
-      "advance_total": 529,
-      "duration_seconds": 21606,
+      "rate_per_hour": 88.2,
+      "median_rate_per_hour": 84.35,
+      "interval_count": 38,
+      "advance_total": 544,
+      "duration_seconds": 22205,
       "median_waitings_count": 21,
       "max_waitings_count": 38,
-      "snapshot_count": 63
+      "snapshot_count": 64
     },
     {
       "weekday": 2,
@@ -1501,12 +1501,12 @@
       "hour": 10,
       "rate_per_hour": 88.85,
       "median_rate_per_hour": 90.6,
-      "interval_count": 235,
-      "advance_total": 3227,
-      "duration_seconds": 130756,
+      "interval_count": 236,
+      "advance_total": 3242,
+      "duration_seconds": 131355,
       "median_waitings_count": 21,
       "max_waitings_count": 70,
-      "snapshot_count": 472
+      "snapshot_count": 473
     },
     {
       "hour": 11,
@@ -1655,14 +1655,14 @@
     },
     {
       "weekday": 2,
-      "rate_per_hour": 82.1,
-      "median_rate_per_hour": 83.31,
-      "interval_count": 353,
-      "advance_total": 4588,
-      "duration_seconds": 201189,
+      "rate_per_hour": 82.12,
+      "median_rate_per_hour": 83.32,
+      "interval_count": 354,
+      "advance_total": 4603,
+      "duration_seconds": 201788,
       "median_waitings_count": 13,
       "max_waitings_count": 52,
-      "snapshot_count": 977
+      "snapshot_count": 978
     },
     {
       "weekday": 3,
