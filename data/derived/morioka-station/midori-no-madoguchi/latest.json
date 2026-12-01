@@ -2,46 +2,46 @@
   "schema_version": 1,
   "location_id": "morioka-station-midori-no-madoguchi",
   "location_name": "盛岡駅みどりの窓口",
-  "generated_at": "2026-12-01T16:18:19+09:00",
-  "observed_at": "2026-12-01T16:18:19+09:00",
+  "generated_at": "2026-12-01T16:26:09+09:00",
+  "observed_at": "2026-12-01T16:26:09+09:00",
   "business_date": "2026-12-01",
-  "waitings_count": 25,
-  "pendings_count": 3,
+  "waitings_count": 22,
+  "pendings_count": 0,
   "waitings_truncated": true,
-  "head_number": 410,
-  "queue_exit_rate_20m": 27.05,
-  "queue_exit_rate_60m": 16.44,
-  "queue_exit_rate_120m": 26.55,
-  "queue_exit_rate_used": 16.44,
+  "head_number": 418,
+  "queue_exit_rate_20m": 27.98,
+  "queue_exit_rate_60m": 20,
+  "queue_exit_rate_120m": 25,
+  "queue_exit_rate_used": 20,
   "rate_source": "60m",
   "rate_is_lower_bound": false,
   "rate_windows": {
     "20m": {
       "window_minutes": 20,
-      "rate_per_hour": 27.05,
-      "interval_count": 3,
+      "rate_per_hour": 27.98,
+      "interval_count": 4,
       "censored_interval_count": 0,
-      "advance_total": 10,
-      "duration_seconds": 1331
+      "advance_total": 14,
+      "duration_seconds": 1801
     },
     "60m": {
       "window_minutes": 60,
-      "rate_per_hour": 16.44,
+      "rate_per_hour": 20,
       "interval_count": 7,
       "censored_interval_count": 0,
-      "advance_total": 17,
-      "duration_seconds": 3722
+      "advance_total": 20,
+      "duration_seconds": 3600
     },
     "120m": {
       "window_minutes": 120,
-      "rate_per_hour": 26.55,
+      "rate_per_hour": 25,
       "interval_count": 13,
       "censored_interval_count": 0,
-      "advance_total": 54,
-      "duration_seconds": 7321
+      "advance_total": 50,
+      "duration_seconds": 7200
     }
   },
-  "estimated_wait_minutes": 91,
+  "estimated_wait_minutes": 66,
   "estimate_confidence": "high",
   "history": {
     "weekday": 2,
@@ -151,7 +151,6 @@
     "2026-12-01"
   ],
   "notes": [
-    "APIは待機列の先頭20件のみを返すため、消化数は観測できた範囲の値です",
-    "保留(pending)の扱いが未確定のため、待ち時間の計算には含めていません"
+    "APIは待機列の先頭20件のみを返すため、消化数は観測できた範囲の値です"
   ]
 }
