@@ -2,14 +2,14 @@
   "schema_version": 1,
   "location_id": "morioka-station-midori-no-madoguchi",
   "location_name": "盛岡駅みどりの窓口",
-  "generated_at": "2026-12-02T09:06:10+09:00",
-  "observed_at": "2026-12-02T09:06:10+09:00",
+  "generated_at": "2026-12-02T09:16:10+09:00",
+  "observed_at": "2026-12-02T09:16:09+09:00",
   "business_date": "2026-12-02",
   "waitings_count": 2,
   "pendings_count": 0,
   "waitings_truncated": false,
-  "head_number": 63,
-  "queue_exit_rate_20m": 29.8,
+  "head_number": 70,
+  "queue_exit_rate_20m": null,
   "queue_exit_rate_60m": 17.91,
   "queue_exit_rate_120m": 15.97,
   "queue_exit_rate_used": 17.91,
@@ -18,17 +18,17 @@
   "rate_windows": {
     "20m": {
       "window_minutes": 20,
-      "rate_per_hour": 29.8,
-      "interval_count": 1,
-      "censored_interval_count": 2,
-      "advance_total": 5,
-      "duration_seconds": 604
+      "rate_per_hour": null,
+      "interval_count": 0,
+      "censored_interval_count": 3,
+      "advance_total": 0,
+      "duration_seconds": 0
     },
     "60m": {
       "window_minutes": 60,
       "rate_per_hour": 17.91,
       "interval_count": 2,
-      "censored_interval_count": 4,
+      "censored_interval_count": 5,
       "advance_total": 6,
       "duration_seconds": 1206
     },
@@ -36,7 +36,7 @@
       "window_minutes": 120,
       "rate_per_hour": 15.97,
       "interval_count": 3,
-      "censored_interval_count": 7,
+      "censored_interval_count": 8,
       "advance_total": 8,
       "duration_seconds": 1803
     }
