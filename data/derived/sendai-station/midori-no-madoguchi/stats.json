@@ -2,14 +2,14 @@
   "schema_version": 1,
   "location_id": "sendai-station-midori-no-madoguchi",
   "location_name": "JR仙台駅３階みどりの窓口",
-  "generated_at": "2026-12-02T14:36:11+09:00",
+  "generated_at": "2026-12-02T14:46:11+09:00",
   "observation_days": 77,
   "date_range": {
     "from": "2026-09-17",
     "to": "2026-12-02"
   },
-  "snapshot_count": 7305,
-  "rate_eligible_interval_count": 2563,
+  "snapshot_count": 7306,
+  "rate_eligible_interval_count": 2564,
   "censored_interval_count": 3635,
   "weekday_hours": [
     {
@@ -736,13 +736,13 @@
       "weekday": 3,
       "hour": 14,
       "rate_per_hour": 89.82,
-      "median_rate_per_hour": 95.29,
-      "interval_count": 30,
-      "advance_total": 434,
-      "duration_seconds": 17395,
-      "median_waitings_count": 23,
+      "median_rate_per_hour": 95.05,
+      "interval_count": 31,
+      "advance_total": 449,
+      "duration_seconds": 17995,
+      "median_waitings_count": 22.5,
       "max_waitings_count": 49,
-      "snapshot_count": 65
+      "snapshot_count": 66
     },
     {
       "weekday": 3,
@@ -1545,12 +1545,12 @@
       "hour": 14,
       "rate_per_hour": 89.54,
       "median_rate_per_hour": 90.3,
-      "interval_count": 231,
-      "advance_total": 3273,
-      "duration_seconds": 131598,
-      "median_waitings_count": 26.5,
+      "interval_count": 232,
+      "advance_total": 3288,
+      "duration_seconds": 132198,
+      "median_waitings_count": 26,
       "max_waitings_count": 88,
-      "snapshot_count": 472
+      "snapshot_count": 473
     },
     {
       "hour": 15,
@@ -1666,14 +1666,14 @@
     },
     {
       "weekday": 3,
-      "rate_per_hour": 85.79,
+      "rate_per_hour": 85.8,
       "median_rate_per_hour": 90,
-      "interval_count": 335,
-      "advance_total": 4562,
-      "duration_seconds": 191442,
+      "interval_count": 336,
+      "advance_total": 4577,
+      "duration_seconds": 192042,
       "median_waitings_count": 13,
       "max_waitings_count": 60,
-      "snapshot_count": 1005
+      "snapshot_count": 1006
     },
     {
       "weekday": 4,
