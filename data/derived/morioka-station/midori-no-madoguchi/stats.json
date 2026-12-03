@@ -2,14 +2,14 @@
   "schema_version": 1,
   "location_id": "morioka-station-midori-no-madoguchi",
   "location_name": "盛岡駅みどりの窓口",
-  "generated_at": "2026-12-03T13:56:11+09:00",
+  "generated_at": "2026-12-03T14:06:22+09:00",
   "observation_days": 100,
   "date_range": {
     "from": "2026-08-04",
     "to": "2026-12-03"
   },
-  "snapshot_count": 10187,
-  "rate_eligible_interval_count": 6419,
+  "snapshot_count": 10188,
+  "rate_eligible_interval_count": 6420,
   "censored_interval_count": 1941,
   "weekday_hours": [
     {
@@ -1323,11 +1323,11 @@
     {
       "weekday": 4,
       "hour": 13,
-      "rate_per_hour": 28.96,
-      "median_rate_per_hour": 24.12,
-      "interval_count": 87,
+      "rate_per_hour": 28.62,
+      "median_rate_per_hour": 24.1,
+      "interval_count": 88,
       "advance_total": 415,
-      "duration_seconds": 51587,
+      "duration_seconds": 52199,
       "median_waitings_count": 31,
       "max_waitings_count": 68,
       "snapshot_count": 91
@@ -1342,7 +1342,7 @@
       "duration_seconds": 48798,
       "median_waitings_count": 34,
       "max_waitings_count": 69,
-      "snapshot_count": 86
+      "snapshot_count": 87
     },
     {
       "weekday": 4,
@@ -2175,11 +2175,11 @@
     },
     {
       "hour": 13,
-      "rate_per_hour": 30.72,
+      "rate_per_hour": 30.66,
       "median_rate_per_hour": 29.85,
-      "interval_count": 571,
+      "interval_count": 572,
       "advance_total": 2893,
-      "duration_seconds": 339037,
+      "duration_seconds": 339649,
       "median_waitings_count": 28,
       "max_waitings_count": 95,
       "snapshot_count": 594
@@ -2193,7 +2193,7 @@
       "duration_seconds": 333453,
       "median_waitings_count": 28,
       "max_waitings_count": 104,
-      "snapshot_count": 600
+      "snapshot_count": 601
     },
     {
       "hour": 15,
@@ -2342,14 +2342,14 @@
     },
     {
       "weekday": 4,
-      "rate_per_hour": 26.42,
-      "median_rate_per_hour": 23.92,
-      "interval_count": 975,
+      "rate_per_hour": 26.39,
+      "median_rate_per_hour": 23.9,
+      "interval_count": 976,
       "advance_total": 4158,
-      "duration_seconds": 566603,
+      "duration_seconds": 567215,
       "median_waitings_count": 12,
       "max_waitings_count": 76,
-      "snapshot_count": 1548
+      "snapshot_count": 1549
     },
     {
       "weekday": 5,
