@@ -2,14 +2,14 @@
   "schema_version": 1,
   "location_id": "sendai-station-midori-no-madoguchi",
   "location_name": "JR仙台駅３階みどりの窓口",
-  "generated_at": "2026-12-04T11:26:17+09:00",
+  "generated_at": "2026-12-04T11:36:11+09:00",
   "observation_days": 79,
   "date_range": {
     "from": "2026-09-17",
     "to": "2026-12-04"
   },
-  "snapshot_count": 7471,
-  "rate_eligible_interval_count": 2622,
+  "snapshot_count": 7472,
+  "rate_eligible_interval_count": 2623,
   "censored_interval_count": 3714,
   "weekday_hours": [
     {
@@ -1107,14 +1107,14 @@
     {
       "weekday": 5,
       "hour": 11,
-      "rate_per_hour": 87.14,
-      "median_rate_per_hour": 89.05,
-      "interval_count": 48,
-      "advance_total": 684,
-      "duration_seconds": 28257,
+      "rate_per_hour": 87.22,
+      "median_rate_per_hour": 89.4,
+      "interval_count": 49,
+      "advance_total": 699,
+      "duration_seconds": 28851,
       "median_waitings_count": 36,
       "max_waitings_count": 48,
-      "snapshot_count": 69
+      "snapshot_count": 70
     },
     {
       "weekday": 5,
@@ -1510,14 +1510,14 @@
     },
     {
       "hour": 11,
-      "rate_per_hour": 87.57,
+      "rate_per_hour": 87.58,
       "median_rate_per_hour": 89.85,
-      "interval_count": 276,
-      "advance_total": 3905,
-      "duration_seconds": 160540,
-      "median_waitings_count": 24,
+      "interval_count": 277,
+      "advance_total": 3920,
+      "duration_seconds": 161134,
+      "median_waitings_count": 24.5,
       "max_waitings_count": 80,
-      "snapshot_count": 481
+      "snapshot_count": 482
     },
     {
       "hour": 12,
@@ -1690,12 +1690,12 @@
       "weekday": 5,
       "rate_per_hour": 89,
       "median_rate_per_hour": 90.15,
-      "interval_count": 433,
-      "advance_total": 6112,
-      "duration_seconds": 247227,
+      "interval_count": 434,
+      "advance_total": 6127,
+      "duration_seconds": 247821,
       "median_waitings_count": 32,
       "max_waitings_count": 123,
-      "snapshot_count": 1081
+      "snapshot_count": 1082
     },
     {
       "weekday": 6,
