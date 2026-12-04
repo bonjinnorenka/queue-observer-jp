@@ -2,14 +2,14 @@
   "schema_version": 1,
   "location_id": "morioka-station-midori-no-madoguchi",
   "location_name": "盛岡駅みどりの窓口",
-  "generated_at": "2026-12-04T12:16:09+09:00",
+  "generated_at": "2026-12-04T12:26:11+09:00",
   "observation_days": 101,
   "date_range": {
     "from": "2026-08-04",
     "to": "2026-12-04"
   },
-  "snapshot_count": 10269,
-  "rate_eligible_interval_count": 6453,
+  "snapshot_count": 10270,
+  "rate_eligible_interval_count": 6454,
   "censored_interval_count": 1976,
   "weekday_hours": [
     {
@@ -1599,14 +1599,14 @@
     {
       "weekday": 5,
       "hour": 12,
-      "rate_per_hour": 29.06,
-      "median_rate_per_hour": 28.45,
-      "interval_count": 79,
+      "rate_per_hour": 28.7,
+      "median_rate_per_hour": 26.41,
+      "interval_count": 80,
       "advance_total": 387,
-      "duration_seconds": 47935,
+      "duration_seconds": 48537,
       "median_waitings_count": 33,
       "max_waitings_count": 84,
-      "snapshot_count": 81
+      "snapshot_count": 82
     },
     {
       "weekday": 5,
@@ -2164,14 +2164,14 @@
     },
     {
       "hour": 12,
-      "rate_per_hour": 29.51,
-      "median_rate_per_hour": 29.95,
-      "interval_count": 585,
+      "rate_per_hour": 29.46,
+      "median_rate_per_hour": 29.92,
+      "interval_count": 586,
       "advance_total": 2864,
-      "duration_seconds": 349374,
+      "duration_seconds": 349976,
       "median_waitings_count": 28,
       "max_waitings_count": 104,
-      "snapshot_count": 596
+      "snapshot_count": 597
     },
     {
       "hour": 13,
@@ -2353,14 +2353,14 @@
     },
     {
       "weekday": 5,
-      "rate_per_hour": 28.47,
-      "median_rate_per_hour": 28.78,
-      "interval_count": 982,
+      "rate_per_hour": 28.44,
+      "median_rate_per_hour": 28.45,
+      "interval_count": 983,
       "advance_total": 4556,
-      "duration_seconds": 576012,
+      "duration_seconds": 576614,
       "median_waitings_count": 19,
       "max_waitings_count": 104,
-      "snapshot_count": 1393
+      "snapshot_count": 1394
     },
     {
       "weekday": 6,
