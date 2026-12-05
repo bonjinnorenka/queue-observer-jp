@@ -2,14 +2,14 @@
   "schema_version": 1,
   "location_id": "sendai-station-midori-no-madoguchi",
   "location_name": "JR仙台駅３階みどりの窓口",
-  "generated_at": "2026-12-05T16:06:10+09:00",
+  "generated_at": "2026-12-05T16:16:09+09:00",
   "observation_days": 80,
   "date_range": {
     "from": "2026-09-17",
     "to": "2026-12-05"
   },
-  "snapshot_count": 7595,
-  "rate_eligible_interval_count": 2683,
+  "snapshot_count": 7596,
+  "rate_eligible_interval_count": 2684,
   "censored_interval_count": 3772,
   "weekday_hours": [
     {
@@ -1371,14 +1371,14 @@
     {
       "weekday": 6,
       "hour": 16,
-      "rate_per_hour": 93.46,
-      "median_rate_per_hour": 95.92,
-      "interval_count": 28,
-      "advance_total": 393,
-      "duration_seconds": 15138,
-      "median_waitings_count": 30.5,
+      "rate_per_hour": 93.1,
+      "median_rate_per_hour": 95.84,
+      "interval_count": 29,
+      "advance_total": 407,
+      "duration_seconds": 15738,
+      "median_waitings_count": 30,
       "max_waitings_count": 59,
-      "snapshot_count": 72
+      "snapshot_count": 73
     },
     {
       "weekday": 6,
@@ -1565,14 +1565,14 @@
     },
     {
       "hour": 16,
-      "rate_per_hour": 95.27,
+      "rate_per_hour": 95.22,
       "median_rate_per_hour": 96.16,
-      "interval_count": 210,
-      "advance_total": 3147,
-      "duration_seconds": 118914,
-      "median_waitings_count": 30,
+      "interval_count": 211,
+      "advance_total": 3161,
+      "duration_seconds": 119514,
+      "median_waitings_count": 29.5,
       "max_waitings_count": 123,
-      "snapshot_count": 487
+      "snapshot_count": 488
     },
     {
       "hour": 17,
@@ -1699,14 +1699,14 @@
     },
     {
       "weekday": 6,
-      "rate_per_hour": 88.6,
-      "median_rate_per_hour": 90.3,
-      "interval_count": 409,
-      "advance_total": 5712,
-      "duration_seconds": 232087,
+      "rate_per_hour": 88.59,
+      "median_rate_per_hour": 90.23,
+      "interval_count": 410,
+      "advance_total": 5726,
+      "duration_seconds": 232687,
       "median_waitings_count": 17,
       "max_waitings_count": 70,
-      "snapshot_count": 1120
+      "snapshot_count": 1121
     }
   ]
 }
