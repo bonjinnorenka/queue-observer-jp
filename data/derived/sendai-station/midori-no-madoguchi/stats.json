@@ -2,14 +2,14 @@
   "schema_version": 1,
   "location_id": "sendai-station-midori-no-madoguchi",
   "location_name": "JR仙台駅３階みどりの窓口",
-  "generated_at": "2026-12-05T13:56:18+09:00",
+  "generated_at": "2026-12-05T14:06:09+09:00",
   "observation_days": 80,
   "date_range": {
     "from": "2026-09-17",
     "to": "2026-12-05"
   },
-  "snapshot_count": 7582,
-  "rate_eligible_interval_count": 2677,
+  "snapshot_count": 7583,
+  "rate_eligible_interval_count": 2678,
   "censored_interval_count": 3765,
   "weekday_hours": [
     {
@@ -1335,11 +1335,11 @@
     {
       "weekday": 6,
       "hour": 13,
-      "rate_per_hour": 90.61,
-      "median_rate_per_hour": 95.76,
-      "interval_count": 38,
-      "advance_total": 573,
-      "duration_seconds": 22765,
+      "rate_per_hour": 90.32,
+      "median_rate_per_hour": 95.68,
+      "interval_count": 39,
+      "advance_total": 586,
+      "duration_seconds": 23356,
       "median_waitings_count": 25,
       "max_waitings_count": 53,
       "snapshot_count": 72
@@ -1352,9 +1352,9 @@
       "interval_count": 29,
       "advance_total": 456,
       "duration_seconds": 17411,
-      "median_waitings_count": 26.5,
+      "median_waitings_count": 27,
       "max_waitings_count": 66,
-      "snapshot_count": 68
+      "snapshot_count": 69
     },
     {
       "weekday": 6,
@@ -1532,11 +1532,11 @@
     },
     {
       "hour": 13,
-      "rate_per_hour": 87.18,
+      "rate_per_hour": 87.14,
       "median_rate_per_hour": 90.15,
-      "interval_count": 232,
-      "advance_total": 3294,
-      "duration_seconds": 136025,
+      "interval_count": 233,
+      "advance_total": 3307,
+      "duration_seconds": 136616,
       "median_waitings_count": 22,
       "max_waitings_count": 92,
       "snapshot_count": 483
@@ -1550,7 +1550,7 @@
       "duration_seconds": 136354,
       "median_waitings_count": 27,
       "max_waitings_count": 88,
-      "snapshot_count": 487
+      "snapshot_count": 488
     },
     {
       "hour": 15,
@@ -1699,14 +1699,14 @@
     },
     {
       "weekday": 6,
-      "rate_per_hour": 88.73,
+      "rate_per_hour": 88.71,
       "median_rate_per_hour": 90.3,
-      "interval_count": 403,
-      "advance_total": 5632,
-      "duration_seconds": 228496,
+      "interval_count": 404,
+      "advance_total": 5645,
+      "duration_seconds": 229087,
       "median_waitings_count": 17,
       "max_waitings_count": 70,
-      "snapshot_count": 1107
+      "snapshot_count": 1108
     }
   ]
 }
