@@ -2,14 +2,14 @@
   "schema_version": 1,
   "location_id": "morioka-station-midori-no-madoguchi",
   "location_name": "盛岡駅みどりの窓口",
-  "generated_at": "2026-12-06T15:46:10+09:00",
+  "generated_at": "2026-12-06T15:56:10+09:00",
   "observation_days": 103,
   "date_range": {
     "from": "2026-08-04",
     "to": "2026-12-06"
   },
-  "snapshot_count": 10479,
-  "rate_eligible_interval_count": 6621,
+  "snapshot_count": 10480,
+  "rate_eligible_interval_count": 6622,
   "censored_interval_count": 1995,
   "weekday_hours": [
     {
@@ -195,14 +195,14 @@
     {
       "weekday": 0,
       "hour": 15,
-      "rate_per_hour": 31.68,
-      "median_rate_per_hour": 29.95,
-      "interval_count": 83,
+      "rate_per_hour": 31.3,
+      "median_rate_per_hour": 29.92,
+      "interval_count": 84,
       "advance_total": 436,
-      "duration_seconds": 49552,
+      "duration_seconds": 50152,
       "median_waitings_count": 27,
       "max_waitings_count": 58,
-      "snapshot_count": 91
+      "snapshot_count": 92
     },
     {
       "weekday": 0,
@@ -2197,14 +2197,14 @@
     },
     {
       "hour": 15,
-      "rate_per_hour": 29.4,
-      "median_rate_per_hour": 29.83,
-      "interval_count": 596,
+      "rate_per_hour": 29.35,
+      "median_rate_per_hour": 29.8,
+      "interval_count": 597,
       "advance_total": 2813,
-      "duration_seconds": 344435,
+      "duration_seconds": 345035,
       "median_waitings_count": 25,
       "max_waitings_count": 104,
-      "snapshot_count": 633
+      "snapshot_count": 634
     },
     {
       "hour": 16,
@@ -2298,14 +2298,14 @@
   "weekdays": [
     {
       "weekday": 0,
-      "rate_per_hour": 29.14,
-      "median_rate_per_hour": 24.39,
-      "interval_count": 892,
+      "rate_per_hour": 29.11,
+      "median_rate_per_hour": 24.28,
+      "interval_count": 893,
       "advance_total": 4215,
-      "duration_seconds": 520734,
+      "duration_seconds": 521334,
       "median_waitings_count": 10,
       "max_waitings_count": 71,
-      "snapshot_count": 1488
+      "snapshot_count": 1489
     },
     {
       "weekday": 1,
