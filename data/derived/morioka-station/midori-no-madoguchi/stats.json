@@ -2,14 +2,14 @@
   "schema_version": 1,
   "location_id": "morioka-station-midori-no-madoguchi",
   "location_name": "盛岡駅みどりの窓口",
-  "generated_at": "2026-12-07T10:29:13+09:00",
+  "generated_at": "2026-12-07T10:36:10+09:00",
   "observation_days": 104,
   "date_range": {
     "from": "2026-08-04",
     "to": "2026-12-07"
   },
-  "snapshot_count": 10541,
-  "rate_eligible_interval_count": 6642,
+  "snapshot_count": 10542,
+  "rate_eligible_interval_count": 6643,
   "censored_interval_count": 2022,
   "weekday_hours": [
     {
@@ -423,14 +423,14 @@
     {
       "weekday": 1,
       "hour": 10,
-      "rate_per_hour": 25.12,
-      "median_rate_per_hour": 23.96,
-      "interval_count": 91,
+      "rate_per_hour": 24.91,
+      "median_rate_per_hour": 23.94,
+      "interval_count": 92,
       "advance_total": 351,
-      "duration_seconds": 50303,
-      "median_waitings_count": 18.5,
+      "duration_seconds": 50721,
+      "median_waitings_count": 18,
       "max_waitings_count": 99,
-      "snapshot_count": 94
+      "snapshot_count": 95
     },
     {
       "weekday": 1,
@@ -2142,14 +2142,14 @@
     },
     {
       "hour": 10,
-      "rate_per_hour": 29.46,
-      "median_rate_per_hour": 28.62,
-      "interval_count": 582,
+      "rate_per_hour": 29.42,
+      "median_rate_per_hour": 28.35,
+      "interval_count": 583,
       "advance_total": 2738,
-      "duration_seconds": 334618,
+      "duration_seconds": 335036,
       "median_waitings_count": 19,
       "max_waitings_count": 99,
-      "snapshot_count": 640
+      "snapshot_count": 641
     },
     {
       "hour": 11,
@@ -2309,14 +2309,14 @@
     },
     {
       "weekday": 1,
-      "rate_per_hour": 26.15,
+      "rate_per_hour": 26.14,
       "median_rate_per_hour": 24,
-      "interval_count": 974,
+      "interval_count": 975,
       "advance_total": 4117,
-      "duration_seconds": 566683,
+      "duration_seconds": 567101,
       "median_waitings_count": 13,
       "max_waitings_count": 104,
-      "snapshot_count": 1475
+      "snapshot_count": 1476
     },
     {
       "weekday": 2,
