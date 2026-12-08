@@ -2,14 +2,14 @@
   "schema_version": 1,
   "location_id": "morioka-station-midori-no-madoguchi",
   "location_name": "盛岡駅みどりの窓口",
-  "generated_at": "2026-12-08T13:16:09+09:00",
+  "generated_at": "2026-12-08T13:26:10+09:00",
   "observation_days": 105,
   "date_range": {
     "from": "2026-08-04",
     "to": "2026-12-08"
   },
-  "snapshot_count": 10650,
-  "rate_eligible_interval_count": 6676,
+  "snapshot_count": 10651,
+  "rate_eligible_interval_count": 6677,
   "censored_interval_count": 2078,
   "weekday_hours": [
     {
@@ -747,14 +747,14 @@
     {
       "weekday": 2,
       "hour": 13,
-      "rate_per_hour": 28.16,
-      "median_rate_per_hour": 27.15,
-      "interval_count": 80,
-      "advance_total": 371,
-      "duration_seconds": 47430,
+      "rate_per_hour": 28.11,
+      "median_rate_per_hour": 24.78,
+      "interval_count": 81,
+      "advance_total": 375,
+      "duration_seconds": 48031,
       "median_waitings_count": 23,
       "max_waitings_count": 59,
-      "snapshot_count": 87
+      "snapshot_count": 88
     },
     {
       "weekday": 2,
@@ -2175,14 +2175,14 @@
     },
     {
       "hour": 13,
-      "rate_per_hour": 30.3,
+      "rate_per_hour": 30.29,
       "median_rate_per_hour": 29.85,
-      "interval_count": 596,
-      "advance_total": 2980,
-      "duration_seconds": 354057,
+      "interval_count": 597,
+      "advance_total": 2984,
+      "duration_seconds": 354658,
       "median_waitings_count": 27,
       "max_waitings_count": 95,
-      "snapshot_count": 620
+      "snapshot_count": 621
     },
     {
       "hour": 14,
@@ -2322,12 +2322,12 @@
       "weekday": 2,
       "rate_per_hour": 26.2,
       "median_rate_per_hour": 24,
-      "interval_count": 851,
-      "advance_total": 3597,
-      "duration_seconds": 494246,
+      "interval_count": 852,
+      "advance_total": 3601,
+      "duration_seconds": 494847,
       "median_waitings_count": 8,
       "max_waitings_count": 63,
-      "snapshot_count": 1509
+      "snapshot_count": 1510
     },
     {
       "weekday": 3,
