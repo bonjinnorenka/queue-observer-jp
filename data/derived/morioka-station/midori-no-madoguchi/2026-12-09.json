@@ -3,8 +3,8 @@
   "location_id": "morioka-station-midori-no-madoguchi",
   "location_name": "盛岡駅みどりの窓口",
   "business_date": "2026-12-09",
-  "generated_at": "2026-12-09T11:56:09+09:00",
-  "snapshot_count": 39,
+  "generated_at": "2026-12-09T12:06:10+09:00",
+  "snapshot_count": 40,
   "snapshots": [
     {
       "observed_at": "2026-12-09T05:46:15+09:00",
@@ -277,6 +277,13 @@
       "waitings_count": 18,
       "pendings_count": 0,
       "waitings_truncated": false,
+      "head_number": 118
+    },
+    {
+      "observed_at": "2026-12-09T12:06:10+09:00",
+      "waitings_count": 26,
+      "pendings_count": 1,
+      "waitings_truncated": true,
       "head_number": 118
     }
   ],
@@ -998,6 +1005,24 @@
       "moved_to_pending": 0,
       "unknown_exits": 4,
       "still_waiting": 13,
+      "queue_exit_rate_per_hour": 0,
+      "censored": false,
+      "rate_eligible": true,
+      "exclusion_reasons": []
+    },
+    {
+      "interval_start": "2026-12-09T11:56:09+09:00",
+      "interval_end": "2026-12-09T12:06:10+09:00",
+      "duration_seconds": 601,
+      "waiting_count_before": 18,
+      "waiting_count_after": 26,
+      "pending_count_before": 0,
+      "pending_count_after": 1,
+      "queue_advance_observed": 0,
+      "queue_exits_observed": 3,
+      "moved_to_pending": 1,
+      "unknown_exits": 2,
+      "still_waiting": 15,
       "queue_exit_rate_per_hour": 0,
       "censored": false,
       "rate_eligible": true,
