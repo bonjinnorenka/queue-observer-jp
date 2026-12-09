@@ -2,14 +2,14 @@
   "schema_version": 1,
   "location_id": "morioka-station-midori-no-madoguchi",
   "location_name": "盛岡駅みどりの窓口",
-  "generated_at": "2026-12-09T11:26:10+09:00",
+  "generated_at": "2026-12-09T11:36:12+09:00",
   "observation_days": 106,
   "date_range": {
     "from": "2026-08-04",
     "to": "2026-12-09"
   },
-  "snapshot_count": 10733,
-  "rate_eligible_interval_count": 6710,
+  "snapshot_count": 10734,
+  "rate_eligible_interval_count": 6711,
   "censored_interval_count": 2111,
   "weekday_hours": [
     {
@@ -1011,14 +1011,14 @@
     {
       "weekday": 3,
       "hour": 11,
-      "rate_per_hour": 26.75,
-      "median_rate_per_hour": 24.12,
-      "interval_count": 87,
+      "rate_per_hour": 26.45,
+      "median_rate_per_hour": 24.1,
+      "interval_count": 88,
       "advance_total": 388,
-      "duration_seconds": 52212,
+      "duration_seconds": 52814,
       "median_waitings_count": 20,
       "max_waitings_count": 55,
-      "snapshot_count": 94
+      "snapshot_count": 95
     },
     {
       "weekday": 3,
@@ -2153,14 +2153,14 @@
     },
     {
       "hour": 11,
-      "rate_per_hour": 25.53,
+      "rate_per_hour": 25.49,
       "median_rate_per_hour": 23.96,
-      "interval_count": 586,
+      "interval_count": 587,
       "advance_total": 2457,
-      "duration_seconds": 346420,
-      "median_waitings_count": 23,
+      "duration_seconds": 347022,
+      "median_waitings_count": 22.5,
       "max_waitings_count": 102,
-      "snapshot_count": 631
+      "snapshot_count": 632
     },
     {
       "hour": 12,
@@ -2331,14 +2331,14 @@
     },
     {
       "weekday": 3,
-      "rate_per_hour": 28.3,
+      "rate_per_hour": 28.27,
       "median_rate_per_hour": 29.85,
-      "interval_count": 941,
+      "interval_count": 942,
       "advance_total": 4320,
-      "duration_seconds": 549608,
+      "duration_seconds": 550210,
       "median_waitings_count": 8,
       "max_waitings_count": 64,
-      "snapshot_count": 1628
+      "snapshot_count": 1629
     },
     {
       "weekday": 4,
