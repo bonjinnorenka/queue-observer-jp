@@ -2,14 +2,14 @@
   "schema_version": 1,
   "location_id": "morioka-station-midori-no-madoguchi",
   "location_name": "盛岡駅みどりの窓口",
-  "generated_at": "2026-12-10T17:26:09+09:00",
+  "generated_at": "2026-12-10T17:36:14+09:00",
   "observation_days": 107,
   "date_range": {
     "from": "2026-08-04",
     "to": "2026-12-10"
   },
-  "snapshot_count": 10863,
-  "rate_eligible_interval_count": 6791,
+  "snapshot_count": 10864,
+  "rate_eligible_interval_count": 6792,
   "censored_interval_count": 2144,
   "weekday_hours": [
     {
@@ -1371,14 +1371,14 @@
     {
       "weekday": 4,
       "hour": 17,
-      "rate_per_hour": 22.61,
-      "median_rate_per_hour": 18.12,
-      "interval_count": 84,
-      "advance_total": 313,
-      "duration_seconds": 49829,
-      "median_waitings_count": 19.5,
+      "rate_per_hour": 22.56,
+      "median_rate_per_hour": 18.03,
+      "interval_count": 85,
+      "advance_total": 316,
+      "duration_seconds": 50434,
+      "median_waitings_count": 19,
       "max_waitings_count": 65,
-      "snapshot_count": 94
+      "snapshot_count": 95
     },
     {
       "weekday": 4,
@@ -2219,14 +2219,14 @@
     },
     {
       "hour": 17,
-      "rate_per_hour": 27.64,
-      "median_rate_per_hour": 26.46,
-      "interval_count": 566,
-      "advance_total": 2581,
-      "duration_seconds": 336195,
+      "rate_per_hour": 27.62,
+      "median_rate_per_hour": 25.06,
+      "interval_count": 567,
+      "advance_total": 2584,
+      "duration_seconds": 336800,
       "median_waitings_count": 17,
       "max_waitings_count": 76,
-      "snapshot_count": 636
+      "snapshot_count": 637
     },
     {
       "hour": 18,
@@ -2342,14 +2342,14 @@
     },
     {
       "weekday": 4,
-      "rate_per_hour": 26.34,
+      "rate_per_hour": 26.33,
       "median_rate_per_hour": 23.92,
-      "interval_count": 1031,
-      "advance_total": 4392,
-      "duration_seconds": 600204,
-      "median_waitings_count": 12,
+      "interval_count": 1032,
+      "advance_total": 4395,
+      "duration_seconds": 600809,
+      "median_waitings_count": 11.5,
       "max_waitings_count": 76,
-      "snapshot_count": 1663
+      "snapshot_count": 1664
     },
     {
       "weekday": 5,
