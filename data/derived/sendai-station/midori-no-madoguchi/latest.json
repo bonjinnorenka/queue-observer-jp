@@ -2,53 +2,53 @@
   "schema_version": 1,
   "location_id": "sendai-station-midori-no-madoguchi",
   "location_name": "JR仙台駅３階みどりの窓口",
-  "generated_at": "2026-12-10T21:06:20+09:00",
-  "observed_at": "2026-12-10T21:06:20+09:00",
-  "business_date": "2026-12-10",
+  "generated_at": "2026-12-11T05:46:16+09:00",
+  "observed_at": "2026-12-11T05:46:15+09:00",
+  "business_date": "2026-12-11",
   "waitings_count": 0,
   "pendings_count": 0,
   "waitings_truncated": false,
   "head_number": null,
   "queue_exit_rate_20m": null,
-  "queue_exit_rate_60m": 30.51,
-  "queue_exit_rate_120m": 39.46,
-  "queue_exit_rate_used": 30.51,
-  "rate_source": "60m",
-  "rate_is_lower_bound": true,
+  "queue_exit_rate_60m": null,
+  "queue_exit_rate_120m": null,
+  "queue_exit_rate_used": null,
+  "rate_source": null,
+  "rate_is_lower_bound": false,
   "rate_windows": {
     "20m": {
       "window_minutes": 20,
       "rate_per_hour": null,
       "interval_count": 0,
-      "censored_interval_count": 1,
+      "censored_interval_count": 0,
       "advance_total": 0,
       "duration_seconds": 0
     },
     "60m": {
       "window_minutes": 60,
-      "rate_per_hour": 30.51,
-      "interval_count": 1,
-      "censored_interval_count": 3,
-      "advance_total": 5,
-      "duration_seconds": 590
+      "rate_per_hour": null,
+      "interval_count": 0,
+      "censored_interval_count": 0,
+      "advance_total": 0,
+      "duration_seconds": 0
     },
     "120m": {
       "window_minutes": 120,
-      "rate_per_hour": 39.46,
-      "interval_count": 2,
-      "censored_interval_count": 10,
-      "advance_total": 9,
-      "duration_seconds": 821
+      "rate_per_hour": null,
+      "interval_count": 0,
+      "censored_interval_count": 0,
+      "advance_total": 0,
+      "duration_seconds": 0
     }
   },
   "estimated_wait_minutes": 0,
-  "estimate_confidence": "low",
+  "estimate_confidence": null,
   "history": {
-    "weekday": 4,
-    "hour": 21,
-    "rate_per_hour": 54.55,
-    "median_waitings_count": 4,
-    "interval_count": 1
+    "weekday": 5,
+    "hour": 5,
+    "rate_per_hour": null,
+    "median_waitings_count": 0,
+    "interval_count": 0
   },
   "available_dates": [
     "2026-09-17",
@@ -135,9 +135,8 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
   ],
-  "notes": [
-    "表示20件が全件消化された区間があるため、実際の速度はこれ以上の可能性があります"
-  ]
+  "notes": []
 }
