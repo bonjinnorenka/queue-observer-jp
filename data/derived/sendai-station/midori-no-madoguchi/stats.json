@@ -2,14 +2,14 @@
   "schema_version": 1,
   "location_id": "sendai-station-midori-no-madoguchi",
   "location_name": "JR仙台駅３階みどりの窓口",
-  "generated_at": "2026-12-11T14:36:13+09:00",
+  "generated_at": "2026-12-11T14:46:13+09:00",
   "observation_days": 86,
   "date_range": {
     "from": "2026-09-17",
     "to": "2026-12-11"
   },
-  "snapshot_count": 8148,
-  "rate_eligible_interval_count": 2740,
+  "snapshot_count": 8149,
+  "rate_eligible_interval_count": 2741,
   "censored_interval_count": 4117,
   "weekday_hours": [
     {
@@ -1143,14 +1143,14 @@
     {
       "weekday": 5,
       "hour": 14,
-      "rate_per_hour": 94.65,
-      "median_rate_per_hour": 96,
-      "interval_count": 47,
-      "advance_total": 700,
-      "duration_seconds": 26623,
+      "rate_per_hour": 94.55,
+      "median_rate_per_hour": 95.92,
+      "interval_count": 48,
+      "advance_total": 715,
+      "duration_seconds": 27223,
       "median_waitings_count": 43,
       "max_waitings_count": 85,
-      "snapshot_count": 79
+      "snapshot_count": 80
     },
     {
       "weekday": 5,
@@ -1544,13 +1544,13 @@
     {
       "hour": 14,
       "rate_per_hour": 89.47,
-      "median_rate_per_hour": 90.6,
-      "interval_count": 247,
-      "advance_total": 3508,
-      "duration_seconds": 141152,
-      "median_waitings_count": 25,
+      "median_rate_per_hour": 90.45,
+      "interval_count": 248,
+      "advance_total": 3523,
+      "duration_seconds": 141752,
+      "median_waitings_count": 25.5,
       "max_waitings_count": 88,
-      "snapshot_count": 527
+      "snapshot_count": 528
     },
     {
       "hour": 15,
@@ -1690,12 +1690,12 @@
       "weekday": 5,
       "rate_per_hour": 89.26,
       "median_rate_per_hour": 90.15,
-      "interval_count": 475,
-      "advance_total": 6724,
-      "duration_seconds": 271203,
+      "interval_count": 476,
+      "advance_total": 6739,
+      "duration_seconds": 271803,
       "median_waitings_count": 31,
       "max_waitings_count": 123,
-      "snapshot_count": 1195
+      "snapshot_count": 1196
     },
     {
       "weekday": 6,
