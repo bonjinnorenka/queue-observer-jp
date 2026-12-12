@@ -2,14 +2,14 @@
   "schema_version": 1,
   "location_id": "morioka-station-midori-no-madoguchi",
   "location_name": "盛岡駅みどりの窓口",
-  "generated_at": "2026-12-12T18:06:09+09:00",
+  "generated_at": "2026-12-12T18:16:12+09:00",
   "observation_days": 109,
   "date_range": {
     "from": "2026-08-04",
     "to": "2026-12-12"
   },
-  "snapshot_count": 11056,
-  "rate_eligible_interval_count": 6912,
+  "snapshot_count": 11057,
+  "rate_eligible_interval_count": 6913,
   "censored_interval_count": 2190,
   "weekday_hours": [
     {
@@ -1959,14 +1959,14 @@
     {
       "weekday": 6,
       "hour": 18,
-      "rate_per_hour": 28.82,
-      "median_rate_per_hour": 27.12,
-      "interval_count": 64,
-      "advance_total": 297,
-      "duration_seconds": 37100,
-      "median_waitings_count": 8.5,
+      "rate_per_hour": 28.84,
+      "median_rate_per_hour": 27.91,
+      "interval_count": 65,
+      "advance_total": 302,
+      "duration_seconds": 37703,
+      "median_waitings_count": 8,
       "max_waitings_count": 49,
-      "snapshot_count": 88
+      "snapshot_count": 89
     },
     {
       "weekday": 6,
@@ -2232,12 +2232,12 @@
       "hour": 18,
       "rate_per_hour": 26.39,
       "median_rate_per_hour": 24.12,
-      "interval_count": 543,
-      "advance_total": 2354,
-      "duration_seconds": 321178,
+      "interval_count": 544,
+      "advance_total": 2359,
+      "duration_seconds": 321781,
       "median_waitings_count": 15,
       "max_waitings_count": 80,
-      "snapshot_count": 643
+      "snapshot_count": 644
     },
     {
       "hour": 19,
@@ -2366,12 +2366,12 @@
       "weekday": 6,
       "rate_per_hour": 29.05,
       "median_rate_per_hour": 29.85,
-      "interval_count": 1001,
-      "advance_total": 4706,
-      "duration_seconds": 583168,
+      "interval_count": 1002,
+      "advance_total": 4711,
+      "duration_seconds": 583771,
       "median_waitings_count": 11,
       "max_waitings_count": 69,
-      "snapshot_count": 1527
+      "snapshot_count": 1528
     }
   ]
 }
