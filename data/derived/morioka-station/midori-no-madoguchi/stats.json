@@ -2,14 +2,14 @@
   "schema_version": 1,
   "location_id": "morioka-station-midori-no-madoguchi",
   "location_name": "盛岡駅みどりの窓口",
-  "generated_at": "2026-12-12T12:26:08+09:00",
+  "generated_at": "2026-12-12T12:36:08+09:00",
   "observation_days": 109,
   "date_range": {
     "from": "2026-08-04",
     "to": "2026-12-12"
   },
-  "snapshot_count": 11022,
-  "rate_eligible_interval_count": 6878,
+  "snapshot_count": 11023,
+  "rate_eligible_interval_count": 6879,
   "censored_interval_count": 2190,
   "weekday_hours": [
     {
@@ -1887,14 +1887,14 @@
     {
       "weekday": 6,
       "hour": 12,
-      "rate_per_hour": 29.64,
-      "median_rate_per_hour": 29.61,
-      "interval_count": 86,
-      "advance_total": 420,
-      "duration_seconds": 51011,
-      "median_waitings_count": 27,
+      "rate_per_hour": 29.58,
+      "median_rate_per_hour": 29.36,
+      "interval_count": 87,
+      "advance_total": 424,
+      "duration_seconds": 51611,
+      "median_waitings_count": 26,
       "max_waitings_count": 54,
-      "snapshot_count": 88
+      "snapshot_count": 89
     },
     {
       "weekday": 6,
@@ -2166,12 +2166,12 @@
       "hour": 12,
       "rate_per_hour": 29.16,
       "median_rate_per_hour": 29.9,
-      "interval_count": 632,
-      "advance_total": 3049,
-      "duration_seconds": 376367,
+      "interval_count": 633,
+      "advance_total": 3053,
+      "duration_seconds": 376967,
       "median_waitings_count": 27,
       "max_waitings_count": 104,
-      "snapshot_count": 647
+      "snapshot_count": 648
     },
     {
       "hour": 13,
@@ -2364,14 +2364,14 @@
     },
     {
       "weekday": 6,
-      "rate_per_hour": 29.12,
+      "rate_per_hour": 29.11,
       "median_rate_per_hour": 29.85,
-      "interval_count": 967,
-      "advance_total": 4552,
-      "duration_seconds": 562767,
+      "interval_count": 968,
+      "advance_total": 4556,
+      "duration_seconds": 563367,
       "median_waitings_count": 11,
       "max_waitings_count": 69,
-      "snapshot_count": 1493
+      "snapshot_count": 1494
     }
   ]
 }
