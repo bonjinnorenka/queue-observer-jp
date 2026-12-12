@@ -2,14 +2,14 @@
   "schema_version": 1,
   "location_id": "morioka-station-midori-no-madoguchi",
   "location_name": "盛岡駅みどりの窓口",
-  "generated_at": "2026-12-12T15:06:10+09:00",
+  "generated_at": "2026-12-12T15:16:13+09:00",
   "observation_days": 109,
   "date_range": {
     "from": "2026-08-04",
     "to": "2026-12-12"
   },
-  "snapshot_count": 11038,
-  "rate_eligible_interval_count": 6894,
+  "snapshot_count": 11039,
+  "rate_eligible_interval_count": 6895,
   "censored_interval_count": 2190,
   "weekday_hours": [
     {
@@ -1923,14 +1923,14 @@
     {
       "weekday": 6,
       "hour": 15,
-      "rate_per_hour": 32.41,
-      "median_rate_per_hour": 30.1,
-      "interval_count": 82,
+      "rate_per_hour": 32.01,
+      "median_rate_per_hour": 30.05,
+      "interval_count": 83,
       "advance_total": 425,
-      "duration_seconds": 47203,
-      "median_waitings_count": 28.5,
+      "duration_seconds": 47805,
+      "median_waitings_count": 28,
       "max_waitings_count": 69,
-      "snapshot_count": 88
+      "snapshot_count": 89
     },
     {
       "weekday": 6,
@@ -2197,14 +2197,14 @@
     },
     {
       "hour": 15,
-      "rate_per_hour": 29.43,
-      "median_rate_per_hour": 29.85,
-      "interval_count": 613,
+      "rate_per_hour": 29.38,
+      "median_rate_per_hour": 29.83,
+      "interval_count": 614,
       "advance_total": 2899,
-      "duration_seconds": 354618,
+      "duration_seconds": 355220,
       "median_waitings_count": 24,
       "max_waitings_count": 104,
-      "snapshot_count": 665
+      "snapshot_count": 666
     },
     {
       "hour": 16,
@@ -2364,14 +2364,14 @@
     },
     {
       "weekday": 6,
-      "rate_per_hour": 29.09,
+      "rate_per_hour": 29.06,
       "median_rate_per_hour": 29.85,
-      "interval_count": 983,
+      "interval_count": 984,
       "advance_total": 4625,
-      "duration_seconds": 572369,
+      "duration_seconds": 572971,
       "median_waitings_count": 11,
       "max_waitings_count": 69,
-      "snapshot_count": 1509
+      "snapshot_count": 1510
     }
   ]
 }
