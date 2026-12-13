@@ -2,13 +2,13 @@
   "schema_version": 1,
   "location_id": "morioka-station-midori-no-madoguchi",
   "location_name": "盛岡駅みどりの窓口",
-  "generated_at": "2026-12-13T19:26:12+09:00",
-  "observed_at": "2026-12-13T19:26:12+09:00",
+  "generated_at": "2026-12-13T19:36:13+09:00",
+  "observed_at": "2026-12-13T19:36:13+09:00",
   "business_date": "2026-12-13",
   "waitings_count": 1,
-  "pendings_count": 0,
+  "pendings_count": 1,
   "waitings_truncated": false,
-  "head_number": 429,
+  "head_number": 433,
   "queue_exit_rate_20m": null,
   "queue_exit_rate_60m": null,
   "queue_exit_rate_120m": null,
@@ -163,6 +163,7 @@
     "2026-12-13"
   ],
   "notes": [
-    "当日の有効な観測が不足しているため、同じ時間帯の履歴平均を使用しています"
+    "当日の有効な観測が不足しているため、同じ時間帯の履歴平均を使用しています",
+    "保留(pending)の扱いが未確定のため、待ち時間の計算には含めていません"
   ]
 }
