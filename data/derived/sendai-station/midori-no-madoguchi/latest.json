@@ -2,53 +2,53 @@
   "schema_version": 1,
   "location_id": "sendai-station-midori-no-madoguchi",
   "location_name": "JR仙台駅３階みどりの窓口",
-  "generated_at": "2026-12-13T16:56:09+09:00",
-  "observed_at": "2026-12-13T16:56:09+09:00",
+  "generated_at": "2026-12-13T17:06:20+09:00",
+  "observed_at": "2026-12-13T17:06:20+09:00",
   "business_date": "2026-12-13",
-  "waitings_count": 35,
+  "waitings_count": 36,
   "pendings_count": 0,
   "waitings_truncated": true,
-  "head_number": 835,
-  "queue_exit_rate_20m": 102,
-  "queue_exit_rate_60m": 87.34,
-  "queue_exit_rate_120m": 87.34,
-  "queue_exit_rate_used": 87.34,
+  "head_number": 852,
+  "queue_exit_rate_20m": 95.13,
+  "queue_exit_rate_60m": 97.06,
+  "queue_exit_rate_120m": 89.5,
+  "queue_exit_rate_used": 97.06,
   "rate_source": "60m",
   "rate_is_lower_bound": true,
   "rate_windows": {
     "20m": {
       "window_minutes": 20,
-      "rate_per_hour": 102,
+      "rate_per_hour": 95.13,
       "interval_count": 2,
       "censored_interval_count": 0,
-      "advance_total": 34,
-      "duration_seconds": 1200
+      "advance_total": 32,
+      "duration_seconds": 1211
     },
     "60m": {
       "window_minutes": 60,
-      "rate_per_hour": 87.34,
-      "interval_count": 5,
+      "rate_per_hour": 97.06,
+      "interval_count": 4,
       "censored_interval_count": 2,
-      "advance_total": 73,
-      "duration_seconds": 3009
+      "advance_total": 65,
+      "duration_seconds": 2411
     },
     "120m": {
       "window_minutes": 120,
-      "rate_per_hour": 87.34,
-      "interval_count": 5,
-      "censored_interval_count": 7,
-      "advance_total": 73,
-      "duration_seconds": 3009
+      "rate_per_hour": 89.5,
+      "interval_count": 6,
+      "censored_interval_count": 6,
+      "advance_total": 90,
+      "duration_seconds": 3620
     }
   },
-  "estimated_wait_minutes": 24,
+  "estimated_wait_minutes": 22,
   "estimate_confidence": "medium",
   "history": {
     "weekday": 0,
-    "hour": 16,
-    "rate_per_hour": 93.78,
-    "median_waitings_count": 31,
-    "interval_count": 36
+    "hour": 17,
+    "rate_per_hour": 88.23,
+    "median_waitings_count": 29,
+    "interval_count": 33
   },
   "available_dates": [
     "2026-09-17",
