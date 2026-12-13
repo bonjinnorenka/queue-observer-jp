@@ -2,53 +2,53 @@
   "schema_version": 1,
   "location_id": "morioka-station-midori-no-madoguchi",
   "location_name": "盛岡駅みどりの窓口",
-  "generated_at": "2026-12-13T15:56:11+09:00",
-  "observed_at": "2026-12-13T15:56:11+09:00",
+  "generated_at": "2026-12-13T16:06:18+09:00",
+  "observed_at": "2026-12-13T16:06:18+09:00",
   "business_date": "2026-12-13",
-  "waitings_count": 9,
-  "pendings_count": 0,
+  "waitings_count": 5,
+  "pendings_count": 2,
   "waitings_truncated": false,
   "head_number": 318,
-  "queue_exit_rate_20m": 38.97,
-  "queue_exit_rate_60m": 40.97,
-  "queue_exit_rate_120m": 29.99,
-  "queue_exit_rate_used": 40.97,
+  "queue_exit_rate_20m": 17.87,
+  "queue_exit_rate_60m": 33.94,
+  "queue_exit_rate_120m": 27.46,
+  "queue_exit_rate_used": 33.94,
   "rate_source": "60m",
   "rate_is_lower_bound": false,
   "rate_windows": {
     "20m": {
       "window_minutes": 20,
-      "rate_per_hour": 38.97,
+      "rate_per_hour": 17.87,
       "interval_count": 2,
       "censored_interval_count": 0,
-      "advance_total": 13,
-      "duration_seconds": 1201
+      "advance_total": 6,
+      "duration_seconds": 1209
     },
     "60m": {
       "window_minutes": 60,
-      "rate_per_hour": 40.97,
+      "rate_per_hour": 33.94,
       "interval_count": 6,
       "censored_interval_count": 0,
-      "advance_total": 41,
-      "duration_seconds": 3603
+      "advance_total": 34,
+      "duration_seconds": 3606
     },
     "120m": {
       "window_minutes": 120,
-      "rate_per_hour": 29.99,
-      "interval_count": 11,
-      "censored_interval_count": 1,
+      "rate_per_hour": 27.46,
+      "interval_count": 12,
+      "censored_interval_count": 0,
       "advance_total": 55,
-      "duration_seconds": 6603
+      "duration_seconds": 7210
     }
   },
-  "estimated_wait_minutes": 13,
+  "estimated_wait_minutes": 9,
   "estimate_confidence": "high",
   "history": {
     "weekday": 0,
-    "hour": 15,
-    "rate_per_hour": 30.93,
-    "median_waitings_count": 27,
-    "interval_count": 85
+    "hour": 16,
+    "rate_per_hour": 33.51,
+    "median_waitings_count": 26.5,
+    "interval_count": 82
   },
   "available_dates": [
     "2026-08-04",
@@ -162,5 +162,7 @@
     "2026-12-12",
     "2026-12-13"
   ],
-  "notes": []
+  "notes": [
+    "保留(pending)の扱いが未確定のため、待ち時間の計算には含めていません"
+  ]
 }
