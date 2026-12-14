@@ -2,14 +2,14 @@
   "schema_version": 1,
   "location_id": "sendai-station-midori-no-madoguchi",
   "location_name": "JR仙台駅３階みどりの窓口",
-  "generated_at": "2026-12-14T18:26:15+09:00",
+  "generated_at": "2026-12-14T18:36:11+09:00",
   "observation_days": 89,
   "date_range": {
     "from": "2026-09-17",
     "to": "2026-12-14"
   },
-  "snapshot_count": 8454,
-  "rate_eligible_interval_count": 2772,
+  "snapshot_count": 8455,
+  "rate_eligible_interval_count": 2773,
   "censored_interval_count": 4320,
   "weekday_hours": [
     {
@@ -375,14 +375,14 @@
     {
       "weekday": 1,
       "hour": 18,
-      "rate_per_hour": 82.89,
-      "median_rate_per_hour": 82.88,
-      "interval_count": 37,
-      "advance_total": 498,
-      "duration_seconds": 21629,
-      "median_waitings_count": 22.5,
+      "rate_per_hour": 83.42,
+      "median_rate_per_hour": 83.87,
+      "interval_count": 38,
+      "advance_total": 515,
+      "duration_seconds": 22224,
+      "median_waitings_count": 23,
       "max_waitings_count": 66,
-      "snapshot_count": 72
+      "snapshot_count": 73
     },
     {
       "weekday": 1,
@@ -1587,14 +1587,14 @@
     },
     {
       "hour": 18,
-      "rate_per_hour": 88.32,
+      "rate_per_hour": 88.38,
       "median_rate_per_hour": 90.15,
-      "interval_count": 241,
-      "advance_total": 3421,
-      "duration_seconds": 139442,
+      "interval_count": 242,
+      "advance_total": 3438,
+      "duration_seconds": 140037,
       "median_waitings_count": 27,
       "max_waitings_count": 100,
-      "snapshot_count": 533
+      "snapshot_count": 534
     },
     {
       "hour": 19,
@@ -1644,14 +1644,14 @@
     },
     {
       "weekday": 1,
-      "rate_per_hour": 86.04,
+      "rate_per_hour": 86.09,
       "median_rate_per_hour": 89.85,
-      "interval_count": 341,
-      "advance_total": 4553,
-      "duration_seconds": 190509,
+      "interval_count": 342,
+      "advance_total": 4570,
+      "duration_seconds": 191104,
       "median_waitings_count": 10,
       "max_waitings_count": 66,
-      "snapshot_count": 1222
+      "snapshot_count": 1223
     },
     {
       "weekday": 2,
