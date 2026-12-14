@@ -2,14 +2,14 @@
   "schema_version": 1,
   "location_id": "morioka-station-midori-no-madoguchi",
   "location_name": "盛岡駅みどりの窓口",
-  "generated_at": "2026-12-14T09:46:15+09:00",
+  "generated_at": "2026-12-14T09:56:18+09:00",
   "observation_days": 111,
   "date_range": {
     "from": "2026-08-04",
     "to": "2026-12-14"
   },
-  "snapshot_count": 11194,
-  "rate_eligible_interval_count": 6943,
+  "snapshot_count": 11195,
+  "rate_eligible_interval_count": 6944,
   "censored_interval_count": 2263,
   "weekday_hours": [
     {
@@ -411,14 +411,14 @@
     {
       "weekday": 1,
       "hour": 9,
-      "rate_per_hour": 23.3,
-      "median_rate_per_hour": 18.08,
-      "interval_count": 68,
-      "advance_total": 253,
-      "duration_seconds": 39093,
+      "rate_per_hour": 23.4,
+      "median_rate_per_hour": 18.12,
+      "interval_count": 69,
+      "advance_total": 258,
+      "duration_seconds": 39696,
       "median_waitings_count": 8,
       "max_waitings_count": 77,
-      "snapshot_count": 99
+      "snapshot_count": 100
     },
     {
       "weekday": 1,
@@ -2131,14 +2131,14 @@
     },
     {
       "hour": 9,
-      "rate_per_hour": 27.42,
-      "median_rate_per_hour": 29.7,
-      "interval_count": 449,
-      "advance_total": 1951,
-      "duration_seconds": 256104,
+      "rate_per_hour": 27.43,
+      "median_rate_per_hour": 29.73,
+      "interval_count": 450,
+      "advance_total": 1956,
+      "duration_seconds": 256707,
       "median_waitings_count": 8,
       "max_waitings_count": 77,
-      "snapshot_count": 682
+      "snapshot_count": 683
     },
     {
       "hour": 10,
@@ -2311,12 +2311,12 @@
       "weekday": 1,
       "rate_per_hour": 25.99,
       "median_rate_per_hour": 24,
-      "interval_count": 1007,
-      "advance_total": 4232,
-      "duration_seconds": 586295,
+      "interval_count": 1008,
+      "advance_total": 4237,
+      "duration_seconds": 586898,
       "median_waitings_count": 12,
       "max_waitings_count": 104,
-      "snapshot_count": 1564
+      "snapshot_count": 1565
     },
     {
       "weekday": 2,
