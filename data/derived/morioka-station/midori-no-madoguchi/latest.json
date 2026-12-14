@@ -2,17 +2,17 @@
   "schema_version": 1,
   "location_id": "morioka-station-midori-no-madoguchi",
   "location_name": "盛岡駅みどりの窓口",
-  "generated_at": "2026-12-14T13:56:19+09:00",
-  "observed_at": "2026-12-14T13:56:18+09:00",
+  "generated_at": "2026-12-14T14:06:09+09:00",
+  "observed_at": "2026-12-14T14:06:09+09:00",
   "business_date": "2026-12-14",
-  "waitings_count": 4,
+  "waitings_count": 1,
   "pendings_count": 0,
   "waitings_truncated": false,
-  "head_number": 192,
+  "head_number": 196,
   "queue_exit_rate_20m": null,
-  "queue_exit_rate_60m": 6.03,
-  "queue_exit_rate_120m": 24.03,
-  "queue_exit_rate_used": 6.03,
+  "queue_exit_rate_60m": 9.02,
+  "queue_exit_rate_120m": 24.02,
+  "queue_exit_rate_used": 9.02,
   "rate_source": "60m",
   "rate_is_lower_bound": true,
   "rate_windows": {
@@ -20,34 +20,34 @@
       "window_minutes": 20,
       "rate_per_hour": null,
       "interval_count": 0,
-      "censored_interval_count": 2,
+      "censored_interval_count": 3,
       "advance_total": 0,
       "duration_seconds": 0
     },
     "60m": {
       "window_minutes": 60,
-      "rate_per_hour": 6.03,
-      "interval_count": 3,
-      "censored_interval_count": 3,
+      "rate_per_hour": 9.02,
+      "interval_count": 2,
+      "censored_interval_count": 4,
       "advance_total": 3,
-      "duration_seconds": 1792
+      "duration_seconds": 1197
     },
     "120m": {
       "window_minutes": 120,
-      "rate_per_hour": 24.03,
-      "interval_count": 8,
-      "censored_interval_count": 4,
-      "advance_total": 32,
-      "duration_seconds": 4794
+      "rate_per_hour": 24.02,
+      "interval_count": 7,
+      "censored_interval_count": 5,
+      "advance_total": 28,
+      "duration_seconds": 4197
     }
   },
-  "estimated_wait_minutes": 40,
+  "estimated_wait_minutes": 7,
   "estimate_confidence": "medium",
   "history": {
     "weekday": 1,
-    "hour": 13,
-    "rate_per_hour": 30.82,
-    "median_waitings_count": 29,
+    "hour": 14,
+    "rate_per_hour": 30.45,
+    "median_waitings_count": 25.5,
     "interval_count": 89
   },
   "available_dates": [
