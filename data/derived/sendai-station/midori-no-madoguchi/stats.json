@@ -2,14 +2,14 @@
   "schema_version": 1,
   "location_id": "sendai-station-midori-no-madoguchi",
   "location_name": "JR仙台駅３階みどりの窓口",
-  "generated_at": "2026-12-15T17:36:10+09:00",
+  "generated_at": "2026-12-15T17:46:15+09:00",
   "observation_days": 90,
   "date_range": {
     "from": "2026-09-17",
     "to": "2026-12-15"
   },
-  "snapshot_count": 8542,
-  "rate_eligible_interval_count": 2779,
+  "snapshot_count": 8543,
+  "rate_eligible_interval_count": 2780,
   "censored_interval_count": 4374,
   "weekday_hours": [
     {
@@ -567,14 +567,14 @@
     {
       "weekday": 2,
       "hour": 17,
-      "rate_per_hour": 83.81,
+      "rate_per_hour": 83.95,
       "median_rate_per_hour": 83.86,
-      "interval_count": 40,
-      "advance_total": 547,
-      "duration_seconds": 23495,
-      "median_waitings_count": 18,
+      "interval_count": 41,
+      "advance_total": 562,
+      "duration_seconds": 24100,
+      "median_waitings_count": 17,
       "max_waitings_count": 37,
-      "snapshot_count": 76
+      "snapshot_count": 77
     },
     {
       "weekday": 2,
@@ -1578,12 +1578,12 @@
       "hour": 17,
       "rate_per_hour": 88.65,
       "median_rate_per_hour": 90,
-      "interval_count": 268,
-      "advance_total": 3834,
-      "duration_seconds": 155695,
+      "interval_count": 269,
+      "advance_total": 3849,
+      "duration_seconds": 156300,
       "median_waitings_count": 26,
       "max_waitings_count": 122,
-      "snapshot_count": 548
+      "snapshot_count": 549
     },
     {
       "hour": 18,
@@ -1655,14 +1655,14 @@
     },
     {
       "weekday": 2,
-      "rate_per_hour": 83.11,
+      "rate_per_hour": 83.12,
       "median_rate_per_hour": 83.86,
-      "interval_count": 396,
-      "advance_total": 5229,
-      "duration_seconds": 226511,
-      "median_waitings_count": 11,
+      "interval_count": 397,
+      "advance_total": 5244,
+      "duration_seconds": 227116,
+      "median_waitings_count": 11.5,
       "max_waitings_count": 52,
-      "snapshot_count": 1207
+      "snapshot_count": 1208
     },
     {
       "weekday": 3,
