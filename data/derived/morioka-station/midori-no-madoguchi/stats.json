@@ -2,14 +2,14 @@
   "schema_version": 1,
   "location_id": "morioka-station-midori-no-madoguchi",
   "location_name": "盛岡駅みどりの窓口",
-  "generated_at": "2026-12-16T14:06:10+09:00",
+  "generated_at": "2026-12-16T14:16:11+09:00",
   "observation_days": 113,
   "date_range": {
     "from": "2026-08-04",
     "to": "2026-12-16"
   },
-  "snapshot_count": 11407,
-  "rate_eligible_interval_count": 7030,
+  "snapshot_count": 11408,
+  "rate_eligible_interval_count": 7031,
   "censored_interval_count": 2358,
   "weekday_hours": [
     {
@@ -1047,14 +1047,14 @@
     {
       "weekday": 3,
       "hour": 14,
-      "rate_per_hour": 27.87,
-      "median_rate_per_hour": 27.05,
-      "interval_count": 90,
-      "advance_total": 409,
-      "duration_seconds": 52823,
+      "rate_per_hour": 27.9,
+      "median_rate_per_hour": 29.85,
+      "interval_count": 91,
+      "advance_total": 414,
+      "duration_seconds": 53424,
       "median_waitings_count": 23,
       "max_waitings_count": 46,
-      "snapshot_count": 99
+      "snapshot_count": 100
     },
     {
       "weekday": 3,
@@ -2186,14 +2186,14 @@
     },
     {
       "hour": 14,
-      "rate_per_hour": 31.36,
+      "rate_per_hour": 31.35,
       "median_rate_per_hour": 30,
-      "interval_count": 642,
-      "advance_total": 3270,
-      "duration_seconds": 375436,
+      "interval_count": 643,
+      "advance_total": 3275,
+      "duration_seconds": 376037,
       "median_waitings_count": 27,
       "max_waitings_count": 104,
-      "snapshot_count": 681
+      "snapshot_count": 682
     },
     {
       "hour": 15,
@@ -2333,12 +2333,12 @@
       "weekday": 3,
       "rate_per_hour": 27.74,
       "median_rate_per_hour": 29.85,
-      "interval_count": 1006,
-      "advance_total": 4527,
-      "duration_seconds": 587500,
+      "interval_count": 1007,
+      "advance_total": 4532,
+      "duration_seconds": 588101,
       "median_waitings_count": 8,
       "max_waitings_count": 64,
-      "snapshot_count": 1738
+      "snapshot_count": 1739
     },
     {
       "weekday": 4,
