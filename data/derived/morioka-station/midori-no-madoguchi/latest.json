@@ -2,46 +2,46 @@
   "schema_version": 1,
   "location_id": "morioka-station-midori-no-madoguchi",
   "location_name": "盛岡駅みどりの窓口",
-  "generated_at": "2026-12-16T15:36:14+09:00",
-  "observed_at": "2026-12-16T15:36:14+09:00",
+  "generated_at": "2026-12-16T15:46:12+09:00",
+  "observed_at": "2026-12-16T15:46:12+09:00",
   "business_date": "2026-12-16",
-  "waitings_count": 13,
-  "pendings_count": 2,
+  "waitings_count": 17,
+  "pendings_count": 0,
   "waitings_truncated": false,
-  "head_number": 280,
-  "queue_exit_rate_20m": 38.87,
-  "queue_exit_rate_60m": 44.95,
-  "queue_exit_rate_120m": 38.97,
-  "queue_exit_rate_used": 44.95,
+  "head_number": 286,
+  "queue_exit_rate_20m": 26.93,
+  "queue_exit_rate_60m": 39.98,
+  "queue_exit_rate_120m": 39.49,
+  "queue_exit_rate_used": 39.98,
   "rate_source": "60m",
   "rate_is_lower_bound": false,
   "rate_windows": {
     "20m": {
       "window_minutes": 20,
-      "rate_per_hour": 38.87,
+      "rate_per_hour": 26.93,
       "interval_count": 2,
       "censored_interval_count": 0,
-      "advance_total": 13,
-      "duration_seconds": 1204
+      "advance_total": 9,
+      "duration_seconds": 1203
     },
     "60m": {
       "window_minutes": 60,
-      "rate_per_hour": 44.95,
+      "rate_per_hour": 39.98,
       "interval_count": 6,
       "censored_interval_count": 0,
-      "advance_total": 45,
-      "duration_seconds": 3604
+      "advance_total": 40,
+      "duration_seconds": 3602
     },
     "120m": {
       "window_minutes": 120,
-      "rate_per_hour": 38.97,
+      "rate_per_hour": 39.49,
       "interval_count": 12,
       "censored_interval_count": 0,
-      "advance_total": 78,
-      "duration_seconds": 7205
+      "advance_total": 79,
+      "duration_seconds": 7201
     }
   },
-  "estimated_wait_minutes": 17,
+  "estimated_wait_minutes": 26,
   "estimate_confidence": "high",
   "history": {
     "weekday": 3,
@@ -165,7 +165,5 @@
     "2026-12-15",
     "2026-12-16"
   ],
-  "notes": [
-    "保留(pending)の扱いが未確定のため、待ち時間の計算には含めていません"
-  ]
+  "notes": []
 }
