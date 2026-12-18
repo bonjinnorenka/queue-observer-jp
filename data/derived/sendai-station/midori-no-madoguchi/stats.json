@@ -2,14 +2,14 @@
   "schema_version": 1,
   "location_id": "sendai-station-midori-no-madoguchi",
   "location_name": "JR仙台駅３階みどりの窓口",
-  "generated_at": "2026-12-19T07:26:16+09:00",
+  "generated_at": "2026-12-19T07:27:26+09:00",
   "observation_days": 94,
   "date_range": {
     "from": "2026-09-17",
     "to": "2026-12-19"
   },
-  "snapshot_count": 8854,
-  "rate_eligible_interval_count": 2815,
+  "snapshot_count": 8855,
+  "rate_eligible_interval_count": 2816,
   "censored_interval_count": 4551,
   "weekday_hours": [
     {
@@ -1263,14 +1263,14 @@
     {
       "weekday": 6,
       "hour": 7,
-      "rate_per_hour": 59.64,
-      "median_rate_per_hour": 60.2,
-      "interval_count": 9,
-      "advance_total": 75,
-      "duration_seconds": 4527,
+      "rate_per_hour": 60.3,
+      "median_rate_per_hour": 60.74,
+      "interval_count": 10,
+      "advance_total": 77,
+      "duration_seconds": 4597,
       "median_waitings_count": 3,
       "max_waitings_count": 17,
-      "snapshot_count": 85
+      "snapshot_count": 86
     },
     {
       "weekday": 6,
@@ -1466,14 +1466,14 @@
     },
     {
       "hour": 7,
-      "rate_per_hour": 56.31,
-      "median_rate_per_hour": 50.94,
-      "interval_count": 27,
-      "advance_total": 214,
-      "duration_seconds": 13681,
+      "rate_per_hour": 56.55,
+      "median_rate_per_hour": 51.56,
+      "interval_count": 28,
+      "advance_total": 216,
+      "duration_seconds": 13751,
       "median_waitings_count": 1,
       "max_waitings_count": 17,
-      "snapshot_count": 576
+      "snapshot_count": 577
     },
     {
       "hour": 8,
@@ -1701,12 +1701,12 @@
       "weekday": 6,
       "rate_per_hour": 88.31,
       "median_rate_per_hour": 90.15,
-      "interval_count": 420,
-      "advance_total": 5855,
-      "duration_seconds": 238685,
+      "interval_count": 421,
+      "advance_total": 5857,
+      "duration_seconds": 238755,
       "median_waitings_count": 15,
       "max_waitings_count": 70,
-      "snapshot_count": 1256
+      "snapshot_count": 1257
     }
   ]
 }
