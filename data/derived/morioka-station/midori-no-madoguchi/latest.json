@@ -2,53 +2,53 @@
   "schema_version": 1,
   "location_id": "morioka-station-midori-no-madoguchi",
   "location_name": "盛岡駅みどりの窓口",
-  "generated_at": "2026-12-18T18:56:13+09:00",
-  "observed_at": "2026-12-18T18:56:13+09:00",
+  "generated_at": "2026-12-18T19:06:14+09:00",
+  "observed_at": "2026-12-18T19:06:14+09:00",
   "business_date": "2026-12-18",
-  "waitings_count": 26,
-  "pendings_count": 3,
+  "waitings_count": 24,
+  "pendings_count": 1,
   "waitings_truncated": true,
   "head_number": 530,
-  "queue_exit_rate_20m": 24.07,
-  "queue_exit_rate_60m": 42,
-  "queue_exit_rate_120m": 45.99,
-  "queue_exit_rate_used": 42,
+  "queue_exit_rate_20m": 0,
+  "queue_exit_rate_60m": 30.02,
+  "queue_exit_rate_120m": 42.97,
+  "queue_exit_rate_used": 30.02,
   "rate_source": "60m",
   "rate_is_lower_bound": false,
   "rate_windows": {
     "20m": {
       "window_minutes": 20,
-      "rate_per_hour": 24.07,
-      "interval_count": 3,
+      "rate_per_hour": 0,
+      "interval_count": 2,
       "censored_interval_count": 0,
-      "advance_total": 12,
-      "duration_seconds": 1795
+      "advance_total": 0,
+      "duration_seconds": 1206
     },
     "60m": {
       "window_minutes": 60,
-      "rate_per_hour": 42,
+      "rate_per_hour": 30.02,
       "interval_count": 7,
       "censored_interval_count": 0,
-      "advance_total": 49,
-      "duration_seconds": 4200
+      "advance_total": 35,
+      "duration_seconds": 4197
     },
     "120m": {
       "window_minutes": 120,
-      "rate_per_hour": 45.99,
+      "rate_per_hour": 42.97,
       "interval_count": 12,
       "censored_interval_count": 0,
-      "advance_total": 92,
-      "duration_seconds": 7201
+      "advance_total": 86,
+      "duration_seconds": 7205
     }
   },
-  "estimated_wait_minutes": 37,
+  "estimated_wait_minutes": 48,
   "estimate_confidence": "high",
   "history": {
     "weekday": 5,
-    "hour": 18,
-    "rate_per_hour": 27.09,
-    "median_waitings_count": 28,
-    "interval_count": 92
+    "hour": 19,
+    "rate_per_hour": 23.65,
+    "median_waitings_count": 22,
+    "interval_count": 83
   },
   "available_dates": [
     "2026-08-04",
