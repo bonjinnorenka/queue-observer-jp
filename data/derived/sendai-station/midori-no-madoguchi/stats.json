@@ -2,14 +2,14 @@
   "schema_version": 1,
   "location_id": "sendai-station-midori-no-madoguchi",
   "location_name": "JR仙台駅３階みどりの窓口",
-  "generated_at": "2026-12-20T11:36:14+09:00",
+  "generated_at": "2026-12-20T11:46:13+09:00",
   "observation_days": 95,
   "date_range": {
     "from": "2026-09-17",
     "to": "2026-12-20"
   },
-  "snapshot_count": 8976,
-  "rate_eligible_interval_count": 2819,
+  "snapshot_count": 8977,
+  "rate_eligible_interval_count": 2820,
   "censored_interval_count": 4634,
   "weekday_hours": [
     {
@@ -87,14 +87,14 @@
     {
       "weekday": 0,
       "hour": 11,
-      "rate_per_hour": 91.44,
-      "median_rate_per_hour": 95.84,
-      "interval_count": 27,
-      "advance_total": 390,
-      "duration_seconds": 15354,
+      "rate_per_hour": 91.39,
+      "median_rate_per_hour": 95.79,
+      "interval_count": 28,
+      "advance_total": 405,
+      "duration_seconds": 15953,
       "median_waitings_count": 15,
       "max_waitings_count": 80,
-      "snapshot_count": 83
+      "snapshot_count": 84
     },
     {
       "weekday": 0,
@@ -1510,14 +1510,14 @@
     },
     {
       "hour": 11,
-      "rate_per_hour": 87.52,
+      "rate_per_hour": 87.53,
       "median_rate_per_hour": 89.85,
-      "interval_count": 283,
-      "advance_total": 4005,
-      "duration_seconds": 164741,
+      "interval_count": 284,
+      "advance_total": 4020,
+      "duration_seconds": 165340,
       "median_waitings_count": 22,
       "max_waitings_count": 80,
-      "snapshot_count": 577
+      "snapshot_count": 578
     },
     {
       "hour": 12,
@@ -1635,12 +1635,12 @@
       "weekday": 0,
       "rate_per_hour": 87.87,
       "median_rate_per_hour": 90,
-      "interval_count": 293,
-      "advance_total": 4027,
-      "duration_seconds": 164991,
+      "interval_count": 294,
+      "advance_total": 4042,
+      "duration_seconds": 165590,
       "median_waitings_count": 11,
       "max_waitings_count": 92,
-      "snapshot_count": 1281
+      "snapshot_count": 1282
     },
     {
       "weekday": 1,
