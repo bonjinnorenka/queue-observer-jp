@@ -2,53 +2,53 @@
   "schema_version": 1,
   "location_id": "sendai-station-midori-no-madoguchi",
   "location_name": "JR仙台駅３階みどりの窓口",
-  "generated_at": "2026-12-21T20:56:23+09:00",
-  "observed_at": "2026-12-21T20:56:23+09:00",
+  "generated_at": "2026-12-21T21:06:25+09:00",
+  "observed_at": "2026-12-21T21:06:25+09:00",
   "business_date": "2026-12-21",
-  "waitings_count": 10,
+  "waitings_count": 6,
   "pendings_count": 0,
   "waitings_truncated": false,
-  "head_number": 1127,
-  "queue_exit_rate_20m": 59.6,
-  "queue_exit_rate_60m": 62.9,
-  "queue_exit_rate_120m": 66.93,
-  "queue_exit_rate_used": 62.9,
+  "head_number": 1136,
+  "queue_exit_rate_20m": 53.64,
+  "queue_exit_rate_60m": 58.82,
+  "queue_exit_rate_120m": 65.92,
+  "queue_exit_rate_used": 58.82,
   "rate_source": "60m",
   "rate_is_lower_bound": false,
   "rate_windows": {
     "20m": {
       "window_minutes": 20,
-      "rate_per_hour": 59.6,
+      "rate_per_hour": 53.64,
       "interval_count": 2,
       "censored_interval_count": 0,
-      "advance_total": 20,
+      "advance_total": 18,
       "duration_seconds": 1208
     },
     "60m": {
       "window_minutes": 60,
-      "rate_per_hour": 62.9,
+      "rate_per_hour": 58.82,
       "interval_count": 6,
       "censored_interval_count": 0,
-      "advance_total": 63,
-      "duration_seconds": 3606
+      "advance_total": 59,
+      "duration_seconds": 3611
     },
     "120m": {
       "window_minutes": 120,
-      "rate_per_hour": 66.93,
-      "interval_count": 12,
+      "rate_per_hour": 65.92,
+      "interval_count": 13,
       "censored_interval_count": 0,
-      "advance_total": 134,
-      "duration_seconds": 7207
+      "advance_total": 143,
+      "duration_seconds": 7809
     }
   },
-  "estimated_wait_minutes": 10,
+  "estimated_wait_minutes": 6,
   "estimate_confidence": "high",
   "history": {
     "weekday": 1,
-    "hour": 20,
-    "rate_per_hour": 52.5,
-    "median_waitings_count": 2,
-    "interval_count": 12
+    "hour": 21,
+    "rate_per_hour": null,
+    "median_waitings_count": 0.5,
+    "interval_count": 0
   },
   "available_dates": [
     "2026-09-17",
