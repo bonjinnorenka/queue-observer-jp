@@ -2,14 +2,14 @@
   "schema_version": 1,
   "location_id": "sendai-station-midori-no-madoguchi",
   "location_name": "JR仙台駅３階みどりの窓口",
-  "generated_at": "2026-12-21T20:06:14+09:00",
+  "generated_at": "2026-12-21T20:16:14+09:00",
   "observation_days": 96,
   "date_range": {
     "from": "2026-09-17",
     "to": "2026-12-21"
   },
-  "snapshot_count": 9122,
-  "rate_eligible_interval_count": 2841,
+  "snapshot_count": 9123,
+  "rate_eligible_interval_count": 2842,
   "censored_interval_count": 4719,
   "weekday_hours": [
     {
@@ -399,14 +399,14 @@
     {
       "weekday": 1,
       "hour": 20,
-      "rate_per_hour": 52.5,
+      "rate_per_hour": 53.54,
       "median_rate_per_hour": 53.82,
-      "interval_count": 12,
-      "advance_total": 105,
-      "duration_seconds": 7200,
+      "interval_count": 13,
+      "advance_total": 116,
+      "duration_seconds": 7800,
       "median_waitings_count": 2,
       "max_waitings_count": 21,
-      "snapshot_count": 79
+      "snapshot_count": 80
     },
     {
       "weekday": 1,
@@ -1609,14 +1609,14 @@
     },
     {
       "hour": 20,
-      "rate_per_hour": 62.56,
+      "rate_per_hour": 62.58,
       "median_rate_per_hour": 59.8,
-      "interval_count": 141,
-      "advance_total": 1424,
-      "duration_seconds": 81949,
+      "interval_count": 142,
+      "advance_total": 1435,
+      "duration_seconds": 82549,
       "median_waitings_count": 5,
       "max_waitings_count": 63,
-      "snapshot_count": 578
+      "snapshot_count": 579
     },
     {
       "hour": 21,
@@ -1644,14 +1644,14 @@
     },
     {
       "weekday": 1,
-      "rate_per_hour": 85.9,
+      "rate_per_hour": 85.84,
       "median_rate_per_hour": 89.85,
-      "interval_count": 366,
-      "advance_total": 4888,
-      "duration_seconds": 204859,
+      "interval_count": 367,
+      "advance_total": 4899,
+      "duration_seconds": 205459,
       "median_waitings_count": 10,
       "max_waitings_count": 66,
-      "snapshot_count": 1325
+      "snapshot_count": 1326
     },
     {
       "weekday": 2,
