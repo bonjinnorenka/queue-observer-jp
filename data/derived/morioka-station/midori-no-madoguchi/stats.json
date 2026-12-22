@@ -2,14 +2,14 @@
   "schema_version": 1,
   "location_id": "morioka-station-midori-no-madoguchi",
   "location_name": "盛岡駅みどりの窓口",
-  "generated_at": "2026-12-22T12:16:16+09:00",
+  "generated_at": "2026-12-22T12:26:29+09:00",
   "observation_days": 119,
   "date_range": {
     "from": "2026-08-04",
     "to": "2026-12-22"
   },
-  "snapshot_count": 11961,
-  "rate_eligible_interval_count": 7317,
+  "snapshot_count": 11962,
+  "rate_eligible_interval_count": 7318,
   "censored_interval_count": 2535,
   "weekday_hours": [
     {
@@ -735,14 +735,14 @@
     {
       "weekday": 2,
       "hour": 12,
-      "rate_per_hour": 28.6,
-      "median_rate_per_hour": 30.05,
-      "interval_count": 87,
+      "rate_per_hour": 28.26,
+      "median_rate_per_hour": 30.03,
+      "interval_count": 88,
       "advance_total": 405,
-      "duration_seconds": 50983,
-      "median_waitings_count": 21,
+      "duration_seconds": 51596,
+      "median_waitings_count": 20.5,
       "max_waitings_count": 63,
-      "snapshot_count": 101
+      "snapshot_count": 102
     },
     {
       "weekday": 2,
@@ -2164,14 +2164,14 @@
     },
     {
       "hour": 12,
-      "rate_per_hour": 29.03,
+      "rate_per_hour": 28.99,
       "median_rate_per_hour": 29.9,
-      "interval_count": 683,
+      "interval_count": 684,
       "advance_total": 3277,
-      "duration_seconds": 406381,
+      "duration_seconds": 406994,
       "median_waitings_count": 25,
       "max_waitings_count": 104,
-      "snapshot_count": 707
+      "snapshot_count": 708
     },
     {
       "hour": 13,
@@ -2320,14 +2320,14 @@
     },
     {
       "weekday": 2,
-      "rate_per_hour": 25.58,
+      "rate_per_hour": 25.55,
       "median_rate_per_hour": 24,
-      "interval_count": 919,
+      "interval_count": 920,
       "advance_total": 3797,
-      "duration_seconds": 534473,
+      "duration_seconds": 535086,
       "median_waitings_count": 7,
       "max_waitings_count": 63,
-      "snapshot_count": 1689
+      "snapshot_count": 1690
     },
     {
       "weekday": 3,
