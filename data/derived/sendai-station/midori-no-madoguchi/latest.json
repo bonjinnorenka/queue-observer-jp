@@ -2,47 +2,47 @@
   "schema_version": 1,
   "location_id": "sendai-station-midori-no-madoguchi",
   "location_name": "JR仙台駅３階みどりの窓口",
-  "generated_at": "2026-12-22T20:36:13+09:00",
-  "observed_at": "2026-12-22T20:36:13+09:00",
+  "generated_at": "2026-12-22T20:46:15+09:00",
+  "observed_at": "2026-12-22T20:46:15+09:00",
   "business_date": "2026-12-22",
-  "waitings_count": 13,
+  "waitings_count": 10,
   "pendings_count": 0,
   "waitings_truncated": false,
-  "head_number": 1023,
-  "queue_exit_rate_20m": 90.15,
-  "queue_exit_rate_60m": 79.98,
-  "queue_exit_rate_120m": 82.07,
-  "queue_exit_rate_used": 79.98,
+  "head_number": 1034,
+  "queue_exit_rate_20m": 89.85,
+  "queue_exit_rate_60m": 78.98,
+  "queue_exit_rate_120m": 81.94,
+  "queue_exit_rate_used": 78.98,
   "rate_source": "60m",
-  "rate_is_lower_bound": true,
+  "rate_is_lower_bound": false,
   "rate_windows": {
     "20m": {
       "window_minutes": 20,
-      "rate_per_hour": 90.15,
-      "interval_count": 3,
+      "rate_per_hour": 89.85,
+      "interval_count": 2,
       "censored_interval_count": 0,
-      "advance_total": 45,
-      "duration_seconds": 1797
+      "advance_total": 30,
+      "duration_seconds": 1202
     },
     "60m": {
       "window_minutes": 60,
-      "rate_per_hour": 79.98,
+      "rate_per_hour": 78.98,
       "interval_count": 6,
-      "censored_interval_count": 1,
-      "advance_total": 80,
+      "censored_interval_count": 0,
+      "advance_total": 79,
       "duration_seconds": 3601
     },
     "120m": {
       "window_minutes": 120,
-      "rate_per_hour": 82.07,
+      "rate_per_hour": 81.94,
       "interval_count": 12,
       "censored_interval_count": 1,
       "advance_total": 164,
-      "duration_seconds": 7194
+      "duration_seconds": 7205
     }
   },
-  "estimated_wait_minutes": 10,
-  "estimate_confidence": "medium",
+  "estimated_wait_minutes": 8,
+  "estimate_confidence": "high",
   "history": {
     "weekday": 2,
     "hour": 20,
@@ -149,7 +149,5 @@
     "2026-12-21",
     "2026-12-22"
   ],
-  "notes": [
-    "表示20件が全件消化された区間があるため、実際の速度はこれ以上の可能性があります"
-  ]
+  "notes": []
 }
