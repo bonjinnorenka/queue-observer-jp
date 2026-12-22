@@ -2,53 +2,53 @@
   "schema_version": 1,
   "location_id": "morioka-station-midori-no-madoguchi",
   "location_name": "盛岡駅みどりの窓口",
-  "generated_at": "2026-12-22T19:56:14+09:00",
-  "observed_at": "2026-12-22T19:56:14+09:00",
+  "generated_at": "2026-12-22T20:06:16+09:00",
+  "observed_at": "2026-12-22T20:06:15+09:00",
   "business_date": "2026-12-22",
-  "waitings_count": 2,
+  "waitings_count": 1,
   "pendings_count": 0,
   "waitings_truncated": false,
-  "head_number": 412,
-  "queue_exit_rate_20m": 17.94,
+  "head_number": 415,
+  "queue_exit_rate_20m": null,
   "queue_exit_rate_60m": 28.46,
-  "queue_exit_rate_120m": 19.66,
+  "queue_exit_rate_120m": 21.6,
   "queue_exit_rate_used": 28.46,
   "rate_source": "60m",
   "rate_is_lower_bound": true,
   "rate_windows": {
     "20m": {
       "window_minutes": 20,
-      "rate_per_hour": 17.94,
-      "interval_count": 1,
+      "rate_per_hour": null,
+      "interval_count": 0,
       "censored_interval_count": 2,
-      "advance_total": 3,
-      "duration_seconds": 602
+      "advance_total": 0,
+      "duration_seconds": 0
     },
     "60m": {
       "window_minutes": 60,
       "rate_per_hour": 28.46,
       "interval_count": 4,
-      "censored_interval_count": 2,
+      "censored_interval_count": 3,
       "advance_total": 19,
       "duration_seconds": 2403
     },
     "120m": {
       "window_minutes": 120,
-      "rate_per_hour": 19.66,
-      "interval_count": 11,
-      "censored_interval_count": 2,
+      "rate_per_hour": 21.6,
+      "interval_count": 10,
+      "censored_interval_count": 3,
       "advance_total": 36,
-      "duration_seconds": 6592
+      "duration_seconds": 6001
     }
   },
-  "estimated_wait_minutes": 4,
+  "estimated_wait_minutes": 2,
   "estimate_confidence": "medium",
   "history": {
     "weekday": 2,
-    "hour": 19,
-    "rate_per_hour": 13.05,
-    "median_waitings_count": 7,
-    "interval_count": 67
+    "hour": 20,
+    "rate_per_hour": 15.96,
+    "median_waitings_count": 2,
+    "interval_count": 42
   },
   "available_dates": [
     "2026-08-04",
