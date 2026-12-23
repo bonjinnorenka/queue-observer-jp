@@ -2,46 +2,46 @@
   "schema_version": 1,
   "location_id": "morioka-station-midori-no-madoguchi",
   "location_name": "盛岡駅みどりの窓口",
-  "generated_at": "2026-12-23T18:16:15+09:00",
-  "observed_at": "2026-12-23T18:16:15+09:00",
+  "generated_at": "2026-12-23T18:26:19+09:00",
+  "observed_at": "2026-12-23T18:26:18+09:00",
   "business_date": "2026-12-23",
-  "waitings_count": 16,
-  "pendings_count": 0,
+  "waitings_count": 13,
+  "pendings_count": 3,
   "waitings_truncated": false,
-  "head_number": 414,
-  "queue_exit_rate_20m": 20.04,
-  "queue_exit_rate_60m": 23.26,
-  "queue_exit_rate_120m": 16.26,
-  "queue_exit_rate_used": 23.26,
+  "head_number": 420,
+  "queue_exit_rate_20m": 14.98,
+  "queue_exit_rate_60m": 21.98,
+  "queue_exit_rate_120m": 16.96,
+  "queue_exit_rate_used": 21.98,
   "rate_source": "60m",
   "rate_is_lower_bound": false,
   "rate_windows": {
     "20m": {
       "window_minutes": 20,
-      "rate_per_hour": 20.04,
-      "interval_count": 3,
+      "rate_per_hour": 14.98,
+      "interval_count": 2,
       "censored_interval_count": 0,
-      "advance_total": 10,
-      "duration_seconds": 1796
+      "advance_total": 5,
+      "duration_seconds": 1202
     },
     "60m": {
       "window_minutes": 60,
-      "rate_per_hour": 23.26,
-      "interval_count": 7,
+      "rate_per_hour": 21.98,
+      "interval_count": 6,
       "censored_interval_count": 0,
-      "advance_total": 27,
-      "duration_seconds": 4179
+      "advance_total": 22,
+      "duration_seconds": 3604
     },
     "120m": {
       "window_minutes": 120,
-      "rate_per_hour": 16.26,
-      "interval_count": 10,
-      "censored_interval_count": 2,
-      "advance_total": 27,
-      "duration_seconds": 5978
+      "rate_per_hour": 16.96,
+      "interval_count": 11,
+      "censored_interval_count": 1,
+      "advance_total": 31,
+      "duration_seconds": 6581
     }
   },
-  "estimated_wait_minutes": 41,
+  "estimated_wait_minutes": 35,
   "estimate_confidence": "high",
   "history": {
     "weekday": 3,
@@ -172,5 +172,7 @@
     "2026-12-22",
     "2026-12-23"
   ],
-  "notes": []
+  "notes": [
+    "保留(pending)の扱いが未確定のため、待ち時間の計算には含めていません"
+  ]
 }
