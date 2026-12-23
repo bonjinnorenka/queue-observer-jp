@@ -2,53 +2,53 @@
   "schema_version": 1,
   "location_id": "sendai-station-midori-no-madoguchi",
   "location_name": "JR仙台駅３階みどりの窓口",
-  "generated_at": "2026-12-23T20:56:22+09:00",
-  "observed_at": "2026-12-23T20:56:22+09:00",
+  "generated_at": "2026-12-23T21:06:16+09:00",
+  "observed_at": "2026-12-23T21:06:16+09:00",
   "business_date": "2026-12-23",
-  "waitings_count": 15,
+  "waitings_count": 8,
   "pendings_count": 0,
   "waitings_truncated": false,
-  "head_number": 1125,
-  "queue_exit_rate_20m": 59.7,
-  "queue_exit_rate_60m": 55,
-  "queue_exit_rate_120m": 68.25,
-  "queue_exit_rate_used": 55,
+  "head_number": 1135,
+  "queue_exit_rate_20m": 62.9,
+  "queue_exit_rate_60m": 56,
+  "queue_exit_rate_120m": 62.33,
+  "queue_exit_rate_used": 56,
   "rate_source": "60m",
   "rate_is_lower_bound": false,
   "rate_windows": {
     "20m": {
       "window_minutes": 20,
-      "rate_per_hour": 59.7,
+      "rate_per_hour": 62.9,
       "interval_count": 2,
       "censored_interval_count": 0,
-      "advance_total": 20,
-      "duration_seconds": 1206
+      "advance_total": 21,
+      "duration_seconds": 1202
     },
     "60m": {
       "window_minutes": 60,
-      "rate_per_hour": 55,
+      "rate_per_hour": 56,
       "interval_count": 6,
       "censored_interval_count": 0,
-      "advance_total": 55,
+      "advance_total": 56,
       "duration_seconds": 3600
     },
     "120m": {
       "window_minutes": 120,
-      "rate_per_hour": 68.25,
+      "rate_per_hour": 62.33,
       "interval_count": 8,
       "censored_interval_count": 4,
-      "advance_total": 91,
-      "duration_seconds": 4800
+      "advance_total": 83,
+      "duration_seconds": 4794
     }
   },
-  "estimated_wait_minutes": 16,
+  "estimated_wait_minutes": 9,
   "estimate_confidence": "high",
   "history": {
     "weekday": 3,
-    "hour": 20,
-    "rate_per_hour": 40.11,
-    "median_waitings_count": 3,
-    "interval_count": 12
+    "hour": 21,
+    "rate_per_hour": null,
+    "median_waitings_count": 2,
+    "interval_count": 0
   },
   "available_dates": [
     "2026-09-17",
