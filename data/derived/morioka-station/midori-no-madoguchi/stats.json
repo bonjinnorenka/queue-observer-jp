@@ -2,14 +2,14 @@
   "schema_version": 1,
   "location_id": "morioka-station-midori-no-madoguchi",
   "location_name": "盛岡駅みどりの窓口",
-  "generated_at": "2026-12-23T13:36:15+09:00",
+  "generated_at": "2026-12-23T13:46:15+09:00",
   "observation_days": 120,
   "date_range": {
     "from": "2026-08-04",
     "to": "2026-12-23"
   },
-  "snapshot_count": 12064,
-  "rate_eligible_interval_count": 7383,
+  "snapshot_count": 12065,
+  "rate_eligible_interval_count": 7384,
   "censored_interval_count": 2561,
   "weekday_hours": [
     {
@@ -1035,14 +1035,14 @@
     {
       "weekday": 3,
       "hour": 13,
-      "rate_per_hour": 32.44,
+      "rate_per_hour": 32.3,
       "median_rate_per_hour": 30,
-      "interval_count": 102,
-      "advance_total": 540,
-      "duration_seconds": 59920,
+      "interval_count": 103,
+      "advance_total": 543,
+      "duration_seconds": 60520,
       "median_waitings_count": 20,
       "max_waitings_count": 64,
-      "snapshot_count": 109
+      "snapshot_count": 110
     },
     {
       "weekday": 3,
@@ -2175,14 +2175,14 @@
     },
     {
       "hour": 13,
-      "rate_per_hour": 30.06,
+      "rate_per_hour": 30.05,
       "median_rate_per_hour": 29.85,
-      "interval_count": 673,
-      "advance_total": 3343,
-      "duration_seconds": 400312,
+      "interval_count": 674,
+      "advance_total": 3346,
+      "duration_seconds": 400912,
       "median_waitings_count": 26,
       "max_waitings_count": 95,
-      "snapshot_count": 712
+      "snapshot_count": 713
     },
     {
       "hour": 14,
@@ -2331,14 +2331,14 @@
     },
     {
       "weekday": 3,
-      "rate_per_hour": 27.98,
+      "rate_per_hour": 27.97,
       "median_rate_per_hour": 29.85,
-      "interval_count": 1054,
-      "advance_total": 4785,
-      "duration_seconds": 615738,
+      "interval_count": 1055,
+      "advance_total": 4788,
+      "duration_seconds": 616338,
       "median_waitings_count": 8,
       "max_waitings_count": 64,
-      "snapshot_count": 1829
+      "snapshot_count": 1830
     },
     {
       "weekday": 4,
