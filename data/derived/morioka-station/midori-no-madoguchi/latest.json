@@ -2,47 +2,47 @@
   "schema_version": 1,
   "location_id": "morioka-station-midori-no-madoguchi",
   "location_name": "盛岡駅みどりの窓口",
-  "generated_at": "2026-12-24T15:46:14+09:00",
-  "observed_at": "2026-12-24T15:46:13+09:00",
+  "generated_at": "2026-12-24T15:56:17+09:00",
+  "observed_at": "2026-12-24T15:56:17+09:00",
   "business_date": "2026-12-24",
-  "waitings_count": 4,
+  "waitings_count": 7,
   "pendings_count": 0,
   "waitings_truncated": false,
-  "head_number": 261,
-  "queue_exit_rate_20m": 36,
-  "queue_exit_rate_60m": 31.72,
-  "queue_exit_rate_120m": 27.02,
-  "queue_exit_rate_used": 31.72,
+  "head_number": 272,
+  "queue_exit_rate_20m": 30.1,
+  "queue_exit_rate_60m": 34.8,
+  "queue_exit_rate_120m": 27.6,
+  "queue_exit_rate_used": 34.8,
   "rate_source": "60m",
-  "rate_is_lower_bound": false,
+  "rate_is_lower_bound": true,
   "rate_windows": {
     "20m": {
       "window_minutes": 20,
-      "rate_per_hour": 36,
-      "interval_count": 2,
-      "censored_interval_count": 0,
-      "advance_total": 12,
-      "duration_seconds": 1200
+      "rate_per_hour": 30.1,
+      "interval_count": 1,
+      "censored_interval_count": 1,
+      "advance_total": 5,
+      "duration_seconds": 598
     },
     "60m": {
       "window_minutes": 60,
-      "rate_per_hour": 31.72,
-      "interval_count": 7,
-      "censored_interval_count": 0,
-      "advance_total": 37,
-      "duration_seconds": 4199
+      "rate_per_hour": 34.8,
+      "interval_count": 5,
+      "censored_interval_count": 1,
+      "advance_total": 29,
+      "duration_seconds": 3000
     },
     "120m": {
       "window_minutes": 120,
-      "rate_per_hour": 27.02,
-      "interval_count": 12,
-      "censored_interval_count": 1,
-      "advance_total": 54,
-      "duration_seconds": 7195
+      "rate_per_hour": 27.6,
+      "interval_count": 10,
+      "censored_interval_count": 2,
+      "advance_total": 46,
+      "duration_seconds": 6000
     }
   },
-  "estimated_wait_minutes": 8,
-  "estimate_confidence": "high",
+  "estimated_wait_minutes": 12,
+  "estimate_confidence": "medium",
   "history": {
     "weekday": 4,
     "hour": 15,
@@ -173,5 +173,7 @@
     "2026-12-23",
     "2026-12-24"
   ],
-  "notes": []
+  "notes": [
+    "表示20件が全件消化された区間があるため、実際の速度はこれ以上の可能性があります"
+  ]
 }
