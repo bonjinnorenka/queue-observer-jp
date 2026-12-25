@@ -2,14 +2,14 @@
   "schema_version": 1,
   "location_id": "morioka-station-midori-no-madoguchi",
   "location_name": "盛岡駅みどりの窓口",
-  "generated_at": "2026-12-25T13:36:14+09:00",
+  "generated_at": "2026-12-25T13:46:14+09:00",
   "observation_days": 122,
   "date_range": {
     "from": "2026-08-04",
     "to": "2026-12-25"
   },
-  "snapshot_count": 12255,
-  "rate_eligible_interval_count": 7495,
+  "snapshot_count": 12256,
+  "rate_eligible_interval_count": 7496,
   "censored_interval_count": 2604,
   "weekday_hours": [
     {
@@ -1611,14 +1611,14 @@
     {
       "weekday": 5,
       "hour": 13,
-      "rate_per_hour": 29,
-      "median_rate_per_hour": 24.31,
-      "interval_count": 98,
-      "advance_total": 472,
-      "duration_seconds": 58593,
+      "rate_per_hour": 28.83,
+      "median_rate_per_hour": 24.16,
+      "interval_count": 99,
+      "advance_total": 474,
+      "duration_seconds": 59193,
       "median_waitings_count": 33,
       "max_waitings_count": 95,
-      "snapshot_count": 99
+      "snapshot_count": 100
     },
     {
       "weekday": 5,
@@ -2175,14 +2175,14 @@
     },
     {
       "hour": 13,
-      "rate_per_hour": 30.03,
+      "rate_per_hour": 30,
       "median_rate_per_hour": 29.85,
-      "interval_count": 685,
-      "advance_total": 3399,
-      "duration_seconds": 407508,
+      "interval_count": 686,
+      "advance_total": 3401,
+      "duration_seconds": 408108,
       "median_waitings_count": 26,
       "max_waitings_count": 95,
-      "snapshot_count": 724
+      "snapshot_count": 725
     },
     {
       "hour": 14,
@@ -2353,14 +2353,14 @@
     },
     {
       "weekday": 5,
-      "rate_per_hour": 28.58,
+      "rate_per_hour": 28.57,
       "median_rate_per_hour": 29.56,
-      "interval_count": 1176,
-      "advance_total": 5483,
-      "duration_seconds": 690621,
+      "interval_count": 1177,
+      "advance_total": 5485,
+      "duration_seconds": 691221,
       "median_waitings_count": 19,
       "max_waitings_count": 104,
-      "snapshot_count": 1684
+      "snapshot_count": 1685
     },
     {
       "weekday": 6,
