@@ -2,14 +2,14 @@
   "schema_version": 1,
   "location_id": "morioka-station-midori-no-madoguchi",
   "location_name": "盛岡駅みどりの窓口",
-  "generated_at": "2026-12-26T06:46:25+09:00",
+  "generated_at": "2026-12-26T06:56:13+09:00",
   "observation_days": 123,
   "date_range": {
     "from": "2026-08-04",
     "to": "2026-12-26"
   },
-  "snapshot_count": 12308,
-  "rate_eligible_interval_count": 7531,
+  "snapshot_count": 12309,
+  "rate_eligible_interval_count": 7532,
   "censored_interval_count": 2618,
   "weekday_hours": [
     {
@@ -1815,14 +1815,14 @@
     {
       "weekday": 6,
       "hour": 6,
-      "rate_per_hour": 12.17,
-      "median_rate_per_hour": 6.27,
-      "interval_count": 17,
-      "advance_total": 32,
-      "duration_seconds": 9463,
+      "rate_per_hour": 11.82,
+      "median_rate_per_hour": 6.2,
+      "interval_count": 18,
+      "advance_total": 33,
+      "duration_seconds": 10051,
       "median_waitings_count": 1,
       "max_waitings_count": 11,
-      "snapshot_count": 106
+      "snapshot_count": 107
     },
     {
       "weekday": 6,
@@ -2098,14 +2098,14 @@
     },
     {
       "hour": 6,
-      "rate_per_hour": 10.1,
+      "rate_per_hour": 10.03,
       "median_rate_per_hour": 6.01,
-      "interval_count": 69,
-      "advance_total": 97,
-      "duration_seconds": 34588,
+      "interval_count": 70,
+      "advance_total": 98,
+      "duration_seconds": 35176,
       "median_waitings_count": 1,
       "max_waitings_count": 11,
-      "snapshot_count": 742
+      "snapshot_count": 743
     },
     {
       "hour": 7,
@@ -2364,14 +2364,14 @@
     },
     {
       "weekday": 6,
-      "rate_per_hour": 28.91,
+      "rate_per_hour": 28.89,
       "median_rate_per_hour": 29.75,
-      "interval_count": 1055,
-      "advance_total": 4927,
-      "duration_seconds": 613537,
+      "interval_count": 1056,
+      "advance_total": 4928,
+      "duration_seconds": 614125,
       "median_waitings_count": 10,
       "max_waitings_count": 69,
-      "snapshot_count": 1648
+      "snapshot_count": 1649
     }
   ]
 }
