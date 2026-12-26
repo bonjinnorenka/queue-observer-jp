@@ -2,14 +2,14 @@
   "schema_version": 1,
   "location_id": "morioka-station-midori-no-madoguchi",
   "location_name": "盛岡駅みどりの窓口",
-  "generated_at": "2026-12-26T11:36:14+09:00",
+  "generated_at": "2026-12-26T11:38:53+09:00",
   "observation_days": 123,
   "date_range": {
     "from": "2026-08-04",
     "to": "2026-12-26"
   },
-  "snapshot_count": 12338,
-  "rate_eligible_interval_count": 7547,
+  "snapshot_count": 12339,
+  "rate_eligible_interval_count": 7548,
   "censored_interval_count": 2628,
   "weekday_hours": [
     {
@@ -1875,14 +1875,14 @@
     {
       "weekday": 6,
       "hour": 11,
-      "rate_per_hour": 24.78,
-      "median_rate_per_hour": 24.06,
-      "interval_count": 96,
-      "advance_total": 388,
-      "duration_seconds": 56379,
+      "rate_per_hour": 24.77,
+      "median_rate_per_hour": 24.04,
+      "interval_count": 97,
+      "advance_total": 389,
+      "duration_seconds": 56539,
       "median_waitings_count": 20,
       "max_waitings_count": 50,
-      "snapshot_count": 102
+      "snapshot_count": 103
     },
     {
       "weekday": 6,
@@ -2154,13 +2154,13 @@
     {
       "hour": 11,
       "rate_per_hour": 25.17,
-      "median_rate_per_hour": 23.96,
-      "interval_count": 651,
-      "advance_total": 2690,
-      "duration_seconds": 384794,
+      "median_rate_per_hour": 23.94,
+      "interval_count": 652,
+      "advance_total": 2691,
+      "duration_seconds": 384954,
       "median_waitings_count": 20,
       "max_waitings_count": 102,
-      "snapshot_count": 735
+      "snapshot_count": 736
     },
     {
       "hour": 12,
@@ -2365,13 +2365,13 @@
     {
       "weekday": 6,
       "rate_per_hour": 28.75,
-      "median_rate_per_hour": 29.75,
-      "interval_count": 1071,
-      "advance_total": 4977,
-      "duration_seconds": 623121,
+      "median_rate_per_hour": 29.73,
+      "interval_count": 1072,
+      "advance_total": 4978,
+      "duration_seconds": 623281,
       "median_waitings_count": 10,
       "max_waitings_count": 69,
-      "snapshot_count": 1678
+      "snapshot_count": 1679
     }
   ]
 }
