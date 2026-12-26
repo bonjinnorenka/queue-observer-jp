@@ -2,14 +2,14 @@
   "schema_version": 1,
   "location_id": "sendai-station-midori-no-madoguchi",
   "location_name": "JR仙台駅３階みどりの窓口",
-  "generated_at": "2026-12-26T17:26:13+09:00",
+  "generated_at": "2026-12-26T17:36:15+09:00",
   "observation_days": 101,
   "date_range": {
     "from": "2026-09-17",
     "to": "2026-12-26"
   },
-  "snapshot_count": 9581,
-  "rate_eligible_interval_count": 2926,
+  "snapshot_count": 9582,
+  "rate_eligible_interval_count": 2927,
   "censored_interval_count": 4971,
   "weekday_hours": [
     {
@@ -1383,14 +1383,14 @@
     {
       "weekday": 6,
       "hour": 17,
-      "rate_per_hour": 90.41,
-      "median_rate_per_hour": 90.23,
-      "interval_count": 46,
-      "advance_total": 693,
-      "duration_seconds": 27593,
+      "rate_per_hour": 90.78,
+      "median_rate_per_hour": 90.3,
+      "interval_count": 47,
+      "advance_total": 711,
+      "duration_seconds": 28195,
       "median_waitings_count": 24,
       "max_waitings_count": 53,
-      "snapshot_count": 87
+      "snapshot_count": 88
     },
     {
       "weekday": 6,
@@ -1576,14 +1576,14 @@
     },
     {
       "hour": 17,
-      "rate_per_hour": 88.82,
+      "rate_per_hour": 88.89,
       "median_rate_per_hour": 90,
-      "interval_count": 285,
-      "advance_total": 4092,
-      "duration_seconds": 165847,
+      "interval_count": 286,
+      "advance_total": 4110,
+      "duration_seconds": 166449,
       "median_waitings_count": 25,
       "max_waitings_count": 122,
-      "snapshot_count": 613
+      "snapshot_count": 614
     },
     {
       "hour": 18,
@@ -1699,14 +1699,14 @@
     },
     {
       "weekday": 6,
-      "rate_per_hour": 88.3,
+      "rate_per_hour": 88.35,
       "median_rate_per_hour": 90.15,
-      "interval_count": 434,
-      "advance_total": 6022,
-      "duration_seconds": 245511,
+      "interval_count": 435,
+      "advance_total": 6040,
+      "duration_seconds": 246113,
       "median_waitings_count": 14,
       "max_waitings_count": 70,
-      "snapshot_count": 1413
+      "snapshot_count": 1414
     }
   ]
 }
