@@ -2,14 +2,14 @@
   "schema_version": 1,
   "location_id": "morioka-station-midori-no-madoguchi",
   "location_name": "盛岡駅みどりの窓口",
-  "generated_at": "2026-12-26T18:16:16+09:00",
+  "generated_at": "2026-12-26T18:26:13+09:00",
   "observation_days": 123,
   "date_range": {
     "from": "2026-08-04",
     "to": "2026-12-26"
   },
-  "snapshot_count": 12379,
-  "rate_eligible_interval_count": 7583,
+  "snapshot_count": 12380,
+  "rate_eligible_interval_count": 7584,
   "censored_interval_count": 2632,
   "weekday_hours": [
     {
@@ -1959,14 +1959,14 @@
     {
       "weekday": 6,
       "hour": 18,
-      "rate_per_hour": 28.03,
-      "median_rate_per_hour": 25.58,
-      "interval_count": 70,
-      "advance_total": 317,
-      "duration_seconds": 40715,
+      "rate_per_hour": 28.06,
+      "median_rate_per_hour": 26.33,
+      "interval_count": 71,
+      "advance_total": 322,
+      "duration_seconds": 41311,
       "median_waitings_count": 8,
       "max_waitings_count": 49,
-      "snapshot_count": 101
+      "snapshot_count": 102
     },
     {
       "weekday": 6,
@@ -2230,14 +2230,14 @@
     },
     {
       "hour": 18,
-      "rate_per_hour": 26.07,
+      "rate_per_hour": 26.08,
       "median_rate_per_hour": 24.12,
-      "interval_count": 599,
-      "advance_total": 2565,
-      "duration_seconds": 354198,
+      "interval_count": 600,
+      "advance_total": 2570,
+      "duration_seconds": 354794,
       "median_waitings_count": 14,
       "max_waitings_count": 80,
-      "snapshot_count": 729
+      "snapshot_count": 730
     },
     {
       "hour": 19,
@@ -2366,12 +2366,12 @@
       "weekday": 6,
       "rate_per_hour": 28.86,
       "median_rate_per_hour": 29.75,
-      "interval_count": 1107,
-      "advance_total": 5163,
-      "duration_seconds": 644121,
+      "interval_count": 1108,
+      "advance_total": 5168,
+      "duration_seconds": 644717,
       "median_waitings_count": 11,
       "max_waitings_count": 69,
-      "snapshot_count": 1719
+      "snapshot_count": 1720
     }
   ]
 }
