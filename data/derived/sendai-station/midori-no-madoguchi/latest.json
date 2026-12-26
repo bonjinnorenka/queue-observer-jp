@@ -2,13 +2,13 @@
   "schema_version": 1,
   "location_id": "sendai-station-midori-no-madoguchi",
   "location_name": "JR仙台駅３階みどりの窓口",
-  "generated_at": "2026-12-26T12:56:16+09:00",
-  "observed_at": "2026-12-26T12:56:15+09:00",
+  "generated_at": "2026-12-26T13:06:16+09:00",
+  "observed_at": "2026-12-26T13:06:16+09:00",
   "business_date": "2026-12-26",
-  "waitings_count": 6,
+  "waitings_count": 14,
   "pendings_count": 0,
   "waitings_truncated": false,
-  "head_number": 575,
+  "head_number": 591,
   "queue_exit_rate_20m": null,
   "queue_exit_rate_60m": 42,
   "queue_exit_rate_120m": 52.17,
@@ -28,7 +28,7 @@
       "window_minutes": 60,
       "rate_per_hour": 42,
       "interval_count": 1,
-      "censored_interval_count": 5,
+      "censored_interval_count": 6,
       "advance_total": 7,
       "duration_seconds": 600
     },
@@ -36,19 +36,19 @@
       "window_minutes": 120,
       "rate_per_hour": 52.17,
       "interval_count": 2,
-      "censored_interval_count": 11,
+      "censored_interval_count": 12,
       "advance_total": 11,
       "duration_seconds": 759
     }
   },
-  "estimated_wait_minutes": 9,
+  "estimated_wait_minutes": 20,
   "estimate_confidence": "low",
   "history": {
     "weekday": 6,
-    "hour": 12,
-    "rate_per_hour": 87.38,
+    "hour": 13,
+    "rate_per_hour": 90.32,
     "median_waitings_count": 20,
-    "interval_count": 30
+    "interval_count": 39
   },
   "available_dates": [
     "2026-09-17",
