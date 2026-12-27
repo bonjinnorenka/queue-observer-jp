@@ -2,52 +2,52 @@
   "schema_version": 1,
   "location_id": "sendai-station-midori-no-madoguchi",
   "location_name": "JR仙台駅３階みどりの窓口",
-  "generated_at": "2026-12-27T14:56:15+09:00",
-  "observed_at": "2026-12-27T14:56:15+09:00",
+  "generated_at": "2026-12-27T15:06:16+09:00",
+  "observed_at": "2026-12-27T15:06:16+09:00",
   "business_date": "2026-12-27",
-  "waitings_count": 16,
+  "waitings_count": 15,
   "pendings_count": 0,
   "waitings_truncated": false,
-  "head_number": 741,
-  "queue_exit_rate_20m": 89.78,
-  "queue_exit_rate_60m": 89.73,
+  "head_number": 762,
+  "queue_exit_rate_20m": 101.32,
+  "queue_exit_rate_60m": 92.73,
   "queue_exit_rate_120m": 89.73,
-  "queue_exit_rate_used": 89.73,
+  "queue_exit_rate_used": 92.73,
   "rate_source": "60m",
   "rate_is_lower_bound": true,
   "rate_windows": {
     "20m": {
       "window_minutes": 20,
-      "rate_per_hour": 89.78,
-      "interval_count": 2,
+      "rate_per_hour": 101.32,
+      "interval_count": 1,
       "censored_interval_count": 1,
-      "advance_total": 30,
-      "duration_seconds": 1203
+      "advance_total": 17,
+      "duration_seconds": 604
     },
     "60m": {
       "window_minutes": 60,
-      "rate_per_hour": 89.73,
-      "interval_count": 5,
-      "censored_interval_count": 1,
-      "advance_total": 75,
-      "duration_seconds": 3009
+      "rate_per_hour": 92.73,
+      "interval_count": 4,
+      "censored_interval_count": 2,
+      "advance_total": 62,
+      "duration_seconds": 2407
     },
     "120m": {
       "window_minutes": 120,
       "rate_per_hour": 89.73,
       "interval_count": 5,
-      "censored_interval_count": 7,
+      "censored_interval_count": 8,
       "advance_total": 75,
       "duration_seconds": 3009
     }
   },
-  "estimated_wait_minutes": 11,
+  "estimated_wait_minutes": 10,
   "estimate_confidence": "medium",
   "history": {
     "weekday": 0,
-    "hour": 14,
-    "rate_per_hour": 89.09,
-    "median_waitings_count": 16,
+    "hour": 15,
+    "rate_per_hour": 93.38,
+    "median_waitings_count": 24,
     "interval_count": 28
   },
   "available_dates": [
