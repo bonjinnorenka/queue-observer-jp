@@ -2,14 +2,14 @@
   "schema_version": 1,
   "location_id": "sendai-station-midori-no-madoguchi",
   "location_name": "JR仙台駅３階みどりの窓口",
-  "generated_at": "2026-12-27T16:06:15+09:00",
+  "generated_at": "2026-12-27T16:16:19+09:00",
   "observation_days": 102,
   "date_range": {
     "from": "2026-09-17",
     "to": "2026-12-27"
   },
-  "snapshot_count": 9667,
-  "rate_eligible_interval_count": 2945,
+  "snapshot_count": 9668,
+  "rate_eligible_interval_count": 2946,
   "censored_interval_count": 5019,
   "weekday_hours": [
     {
@@ -147,14 +147,14 @@
     {
       "weekday": 0,
       "hour": 16,
-      "rate_per_hour": 93.42,
+      "rate_per_hour": 93.47,
       "median_rate_per_hour": 95.36,
-      "interval_count": 41,
-      "advance_total": 611,
-      "duration_seconds": 23545,
+      "interval_count": 42,
+      "advance_total": 627,
+      "duration_seconds": 24149,
       "median_waitings_count": 30,
       "max_waitings_count": 57,
-      "snapshot_count": 87
+      "snapshot_count": 88
     },
     {
       "weekday": 0,
@@ -1566,13 +1566,13 @@
     {
       "hour": 16,
       "rate_per_hour": 94.09,
-      "median_rate_per_hour": 96.14,
-      "interval_count": 247,
-      "advance_total": 3664,
-      "duration_seconds": 140194,
+      "median_rate_per_hour": 96.07,
+      "interval_count": 248,
+      "advance_total": 3680,
+      "duration_seconds": 140798,
       "median_waitings_count": 25,
       "max_waitings_count": 123,
-      "snapshot_count": 621
+      "snapshot_count": 622
     },
     {
       "hour": 17,
@@ -1633,14 +1633,14 @@
   "weekdays": [
     {
       "weekday": 0,
-      "rate_per_hour": 87.82,
+      "rate_per_hour": 87.84,
       "median_rate_per_hour": 90,
-      "interval_count": 313,
-      "advance_total": 4316,
-      "duration_seconds": 176927,
+      "interval_count": 314,
+      "advance_total": 4332,
+      "duration_seconds": 177531,
       "median_waitings_count": 10,
       "max_waitings_count": 92,
-      "snapshot_count": 1404
+      "snapshot_count": 1405
     },
     {
       "weekday": 1,
