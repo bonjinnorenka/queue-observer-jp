@@ -2,14 +2,14 @@
   "schema_version": 1,
   "location_id": "morioka-station-midori-no-madoguchi",
   "location_name": "盛岡駅みどりの窓口",
-  "generated_at": "2026-12-27T11:26:12+09:00",
+  "generated_at": "2026-12-27T11:36:13+09:00",
   "observation_days": 124,
   "date_range": {
     "from": "2026-08-04",
     "to": "2026-12-27"
   },
-  "snapshot_count": 12431,
-  "rate_eligible_interval_count": 7600,
+  "snapshot_count": 12432,
+  "rate_eligible_interval_count": 7601,
   "censored_interval_count": 2654,
   "weekday_hours": [
     {
@@ -148,13 +148,13 @@
       "weekday": 0,
       "hour": 11,
       "rate_per_hour": 23.92,
-      "median_rate_per_hour": 17.22,
-      "interval_count": 85,
-      "advance_total": 335,
-      "duration_seconds": 50412,
-      "median_waitings_count": 16.5,
+      "median_rate_per_hour": 17.55,
+      "interval_count": 86,
+      "advance_total": 339,
+      "duration_seconds": 51014,
+      "median_waitings_count": 17,
       "max_waitings_count": 66,
-      "snapshot_count": 106
+      "snapshot_count": 107
     },
     {
       "weekday": 0,
@@ -2153,14 +2153,14 @@
     },
     {
       "hour": 11,
-      "rate_per_hour": 25.17,
+      "rate_per_hour": 25.16,
       "median_rate_per_hour": 23.92,
-      "interval_count": 657,
-      "advance_total": 2711,
-      "duration_seconds": 387795,
+      "interval_count": 658,
+      "advance_total": 2715,
+      "duration_seconds": 388397,
       "median_waitings_count": 20,
       "max_waitings_count": 102,
-      "snapshot_count": 741
+      "snapshot_count": 742
     },
     {
       "hour": 12,
@@ -2300,12 +2300,12 @@
       "weekday": 0,
       "rate_per_hour": 28.39,
       "median_rate_per_hour": 24.12,
-      "interval_count": 1000,
-      "advance_total": 4603,
-      "duration_seconds": 583682,
+      "interval_count": 1001,
+      "advance_total": 4607,
+      "duration_seconds": 584284,
       "median_waitings_count": 8,
       "max_waitings_count": 71,
-      "snapshot_count": 1746
+      "snapshot_count": 1747
     },
     {
       "weekday": 1,
