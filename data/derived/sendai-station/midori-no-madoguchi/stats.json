@@ -2,14 +2,14 @@
   "schema_version": 1,
   "location_id": "sendai-station-midori-no-madoguchi",
   "location_name": "JR仙台駅３階みどりの窓口",
-  "generated_at": "2026-12-27T14:16:26+09:00",
+  "generated_at": "2026-12-27T14:26:18+09:00",
   "observation_days": 102,
   "date_range": {
     "from": "2026-09-17",
     "to": "2026-12-27"
   },
-  "snapshot_count": 9655,
-  "rate_eligible_interval_count": 2938,
+  "snapshot_count": 9656,
+  "rate_eligible_interval_count": 2939,
   "censored_interval_count": 5015,
   "weekday_hours": [
     {
@@ -123,14 +123,14 @@
     {
       "weekday": 0,
       "hour": 14,
-      "rate_per_hour": 89.96,
-      "median_rate_per_hour": 95.52,
-      "interval_count": 29,
-      "advance_total": 405,
-      "duration_seconds": 16208,
-      "median_waitings_count": 17,
+      "rate_per_hour": 89.57,
+      "median_rate_per_hour": 92.84,
+      "interval_count": 30,
+      "advance_total": 418,
+      "duration_seconds": 16801,
+      "median_waitings_count": 17.5,
       "max_waitings_count": 88,
-      "snapshot_count": 89
+      "snapshot_count": 90
     },
     {
       "weekday": 0,
@@ -1543,14 +1543,14 @@
     },
     {
       "hour": 14,
-      "rate_per_hour": 89.84,
-      "median_rate_per_hour": 91.06,
-      "interval_count": 259,
-      "advance_total": 3703,
-      "duration_seconds": 148378,
+      "rate_per_hour": 89.8,
+      "median_rate_per_hour": 90.99,
+      "interval_count": 260,
+      "advance_total": 3716,
+      "duration_seconds": 148971,
       "median_waitings_count": 23,
       "max_waitings_count": 88,
-      "snapshot_count": 623
+      "snapshot_count": 624
     },
     {
       "hour": 15,
@@ -1633,14 +1633,14 @@
   "weekdays": [
     {
       "weekday": 0,
-      "rate_per_hour": 87.87,
+      "rate_per_hour": 87.84,
       "median_rate_per_hour": 90,
-      "interval_count": 306,
-      "advance_total": 4217,
-      "duration_seconds": 172777,
+      "interval_count": 307,
+      "advance_total": 4230,
+      "duration_seconds": 173370,
       "median_waitings_count": 10,
       "max_waitings_count": 92,
-      "snapshot_count": 1392
+      "snapshot_count": 1393
     },
     {
       "weekday": 1,
