@@ -2,17 +2,17 @@
   "schema_version": 1,
   "location_id": "sendai-station-midori-no-madoguchi",
   "location_name": "JR仙台駅３階みどりの窓口",
-  "generated_at": "2026-12-28T19:56:20+09:00",
-  "observed_at": "2026-12-28T19:56:20+09:00",
+  "generated_at": "2026-12-28T20:06:15+09:00",
+  "observed_at": "2026-12-28T20:06:15+09:00",
   "business_date": "2026-12-28",
-  "waitings_count": 8,
+  "waitings_count": 4,
   "pendings_count": 0,
   "waitings_truncated": false,
-  "head_number": 1231,
+  "head_number": 1247,
   "queue_exit_rate_20m": 106.4,
-  "queue_exit_rate_60m": 86.07,
+  "queue_exit_rate_60m": 83.58,
   "queue_exit_rate_120m": 82.29,
-  "queue_exit_rate_used": 86.07,
+  "queue_exit_rate_used": 83.58,
   "rate_source": "60m",
   "rate_is_lower_bound": true,
   "rate_windows": {
@@ -20,35 +20,35 @@
       "window_minutes": 20,
       "rate_per_hour": 106.4,
       "interval_count": 1,
-      "censored_interval_count": 1,
+      "censored_interval_count": 2,
       "advance_total": 18,
       "duration_seconds": 609
     },
     "60m": {
       "window_minutes": 60,
-      "rate_per_hour": 86.07,
-      "interval_count": 4,
-      "censored_interval_count": 3,
-      "advance_total": 58,
-      "duration_seconds": 2426
+      "rate_per_hour": 83.58,
+      "interval_count": 3,
+      "censored_interval_count": 4,
+      "advance_total": 42,
+      "duration_seconds": 1809
     },
     "120m": {
       "window_minutes": 120,
       "rate_per_hour": 82.29,
       "interval_count": 8,
-      "censored_interval_count": 4,
+      "censored_interval_count": 5,
       "advance_total": 110,
       "duration_seconds": 4812
     }
   },
-  "estimated_wait_minutes": 6,
+  "estimated_wait_minutes": 3,
   "estimate_confidence": "medium",
   "history": {
     "weekday": 1,
-    "hour": 19,
-    "rate_per_hour": 76.11,
-    "median_waitings_count": 13,
-    "interval_count": 34
+    "hour": 20,
+    "rate_per_hour": 54.61,
+    "median_waitings_count": 3,
+    "interval_count": 18
   },
   "available_dates": [
     "2026-09-17",
