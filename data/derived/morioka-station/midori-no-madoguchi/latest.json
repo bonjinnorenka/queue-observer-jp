@@ -2,35 +2,35 @@
   "schema_version": 1,
   "location_id": "morioka-station-midori-no-madoguchi",
   "location_name": "盛岡駅みどりの窓口",
-  "generated_at": "2026-12-31T13:56:08+09:00",
-  "observed_at": "2026-12-31T13:56:08+09:00",
+  "generated_at": "2026-12-31T14:06:15+09:00",
+  "observed_at": "2026-12-31T14:06:15+09:00",
   "business_date": "2026-12-31",
-  "waitings_count": 5,
-  "pendings_count": 0,
+  "waitings_count": 6,
+  "pendings_count": 1,
   "waitings_truncated": false,
-  "head_number": 237,
-  "queue_exit_rate_20m": 49.32,
-  "queue_exit_rate_60m": 14.4,
+  "head_number": 246,
+  "queue_exit_rate_20m": null,
+  "queue_exit_rate_60m": 23.97,
   "queue_exit_rate_120m": 9.01,
-  "queue_exit_rate_used": 14.4,
+  "queue_exit_rate_used": 23.97,
   "rate_source": "60m",
   "rate_is_lower_bound": true,
   "rate_windows": {
     "20m": {
       "window_minutes": 20,
-      "rate_per_hour": 49.32,
-      "interval_count": 1,
+      "rate_per_hour": null,
+      "interval_count": 0,
       "censored_interval_count": 2,
-      "advance_total": 8,
-      "duration_seconds": 584
+      "advance_total": 0,
+      "duration_seconds": 0
     },
     "60m": {
       "window_minutes": 60,
-      "rate_per_hour": 14.4,
-      "interval_count": 5,
-      "censored_interval_count": 2,
+      "rate_per_hour": 23.97,
+      "interval_count": 3,
+      "censored_interval_count": 3,
       "advance_total": 12,
-      "duration_seconds": 3000
+      "duration_seconds": 1802
     },
     "120m": {
       "window_minutes": 120,
@@ -41,14 +41,14 @@
       "duration_seconds": 4797
     }
   },
-  "estimated_wait_minutes": 21,
+  "estimated_wait_minutes": 15,
   "estimate_confidence": "medium",
   "history": {
     "weekday": 4,
-    "hour": 13,
-    "rate_per_hour": 28.44,
-    "median_waitings_count": 28,
-    "interval_count": 105
+    "hour": 14,
+    "rate_per_hour": 32.08,
+    "median_waitings_count": 29,
+    "interval_count": 102
   },
   "available_dates": [
     "2026-08-04",
@@ -181,6 +181,7 @@
     "2026-12-31"
   ],
   "notes": [
-    "表示20件が全件消化された区間があるため、実際の速度はこれ以上の可能性があります"
+    "表示20件が全件消化された区間があるため、実際の速度はこれ以上の可能性があります",
+    "保留(pending)の扱いが未確定のため、待ち時間の計算には含めていません"
   ]
 }
