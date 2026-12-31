@@ -2,53 +2,53 @@
   "schema_version": 1,
   "location_id": "morioka-station-midori-no-madoguchi",
   "location_name": "盛岡駅みどりの窓口",
-  "generated_at": "2026-12-31T12:56:14+09:00",
-  "observed_at": "2026-12-31T12:56:14+09:00",
+  "generated_at": "2026-12-31T13:06:13+09:00",
+  "observed_at": "2026-12-31T13:06:13+09:00",
   "business_date": "2026-12-31",
-  "waitings_count": 5,
-  "pendings_count": 0,
+  "waitings_count": 8,
+  "pendings_count": 1,
   "waitings_truncated": false,
   "head_number": 176,
   "queue_exit_rate_20m": 0,
   "queue_exit_rate_60m": 0,
-  "queue_exit_rate_120m": 4.82,
-  "queue_exit_rate_used": 4.82,
+  "queue_exit_rate_120m": 4.01,
+  "queue_exit_rate_used": 4.01,
   "rate_source": "120m",
   "rate_is_lower_bound": false,
   "rate_windows": {
     "20m": {
       "window_minutes": 20,
       "rate_per_hour": 0,
-      "interval_count": 2,
+      "interval_count": 3,
       "censored_interval_count": 0,
       "advance_total": 0,
-      "duration_seconds": 1200
+      "duration_seconds": 1799
     },
     "60m": {
       "window_minutes": 60,
       "rate_per_hour": 0,
-      "interval_count": 4,
-      "censored_interval_count": 1,
+      "interval_count": 5,
+      "censored_interval_count": 0,
       "advance_total": 0,
-      "duration_seconds": 2396
+      "duration_seconds": 2995
     },
     "120m": {
       "window_minutes": 120,
-      "rate_per_hour": 4.82,
-      "interval_count": 5,
-      "censored_interval_count": 6,
+      "rate_per_hour": 4.01,
+      "interval_count": 6,
+      "censored_interval_count": 5,
       "advance_total": 4,
-      "duration_seconds": 2989
+      "duration_seconds": 3588
     }
   },
-  "estimated_wait_minutes": 62,
+  "estimated_wait_minutes": 120,
   "estimate_confidence": "medium",
   "history": {
     "weekday": 4,
-    "hour": 12,
-    "rate_per_hour": 27.86,
+    "hour": 13,
+    "rate_per_hour": 28.44,
     "median_waitings_count": 28,
-    "interval_count": 106
+    "interval_count": 105
   },
   "available_dates": [
     "2026-08-04",
@@ -181,6 +181,7 @@
     "2026-12-31"
   ],
   "notes": [
-    "直近60分に有効な観測がないため、直近120分の速度を使用しています"
+    "直近60分に有効な観測がないため、直近120分の速度を使用しています",
+    "保留(pending)の扱いが未確定のため、待ち時間の計算には含めていません"
   ]
 }
