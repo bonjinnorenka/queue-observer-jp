@@ -2,14 +2,14 @@
   "schema_version": 1,
   "location_id": "morioka-station-midori-no-madoguchi",
   "location_name": "盛岡駅みどりの窓口",
-  "generated_at": "2027-01-02T08:16:09+09:00",
+  "generated_at": "2027-01-02T08:26:12+09:00",
   "observation_days": 130,
   "date_range": {
     "from": "2026-08-04",
     "to": "2027-01-02"
   },
-  "snapshot_count": 12979,
-  "rate_eligible_interval_count": 7812,
+  "snapshot_count": 12980,
+  "rate_eligible_interval_count": 7813,
   "censored_interval_count": 2862,
   "weekday_hours": [
     {
@@ -1839,14 +1839,14 @@
     {
       "weekday": 6,
       "hour": 8,
-      "rate_per_hour": 27.4,
-      "median_rate_per_hour": 24.12,
-      "interval_count": 59,
+      "rate_per_hour": 26.91,
+      "median_rate_per_hour": 24.1,
+      "interval_count": 60,
       "advance_total": 251,
-      "duration_seconds": 32981,
-      "median_waitings_count": 6,
+      "duration_seconds": 33584,
+      "median_waitings_count": 5.5,
       "max_waitings_count": 35,
-      "snapshot_count": 109
+      "snapshot_count": 110
     },
     {
       "weekday": 6,
@@ -2120,14 +2120,14 @@
     },
     {
       "hour": 8,
-      "rate_per_hour": 22.16,
-      "median_rate_per_hour": 18.18,
-      "interval_count": 226,
+      "rate_per_hour": 22.05,
+      "median_rate_per_hour": 18.12,
+      "interval_count": 227,
       "advance_total": 765,
-      "duration_seconds": 124296,
+      "duration_seconds": 124899,
       "median_waitings_count": 3,
       "max_waitings_count": 46,
-      "snapshot_count": 793
+      "snapshot_count": 794
     },
     {
       "hour": 9,
@@ -2364,14 +2364,14 @@
     },
     {
       "weekday": 6,
-      "rate_per_hour": 28.84,
+      "rate_per_hour": 28.81,
       "median_rate_per_hour": 29.75,
-      "interval_count": 1111,
+      "interval_count": 1112,
       "advance_total": 5179,
-      "duration_seconds": 646505,
+      "duration_seconds": 647108,
       "median_waitings_count": 10,
       "max_waitings_count": 69,
-      "snapshot_count": 1752
+      "snapshot_count": 1753
     }
   ]
 }
