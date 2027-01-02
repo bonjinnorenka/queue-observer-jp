@@ -2,14 +2,14 @@
   "schema_version": 1,
   "location_id": "morioka-station-midori-no-madoguchi",
   "location_name": "盛岡駅みどりの窓口",
-  "generated_at": "2027-01-02T11:46:10+09:00",
+  "generated_at": "2027-01-02T11:56:09+09:00",
   "observation_days": 130,
   "date_range": {
     "from": "2026-08-04",
     "to": "2027-01-02"
   },
-  "snapshot_count": 13001,
-  "rate_eligible_interval_count": 7828,
+  "snapshot_count": 13002,
+  "rate_eligible_interval_count": 7829,
   "censored_interval_count": 2868,
   "weekday_hours": [
     {
@@ -1875,14 +1875,14 @@
     {
       "weekday": 6,
       "hour": 11,
-      "rate_per_hour": 25.33,
+      "rate_per_hour": 25.38,
       "median_rate_per_hour": 24.08,
-      "interval_count": 103,
-      "advance_total": 422,
-      "duration_seconds": 59979,
+      "interval_count": 104,
+      "advance_total": 427,
+      "duration_seconds": 60579,
       "median_waitings_count": 20,
       "max_waitings_count": 50,
-      "snapshot_count": 110
+      "snapshot_count": 111
     },
     {
       "weekday": 6,
@@ -2153,14 +2153,14 @@
     },
     {
       "hour": 11,
-      "rate_per_hour": 25.51,
+      "rate_per_hour": 25.52,
       "median_rate_per_hour": 23.96,
-      "interval_count": 684,
-      "advance_total": 2859,
-      "duration_seconds": 403408,
+      "interval_count": 685,
+      "advance_total": 2864,
+      "duration_seconds": 404008,
       "median_waitings_count": 20,
       "max_waitings_count": 102,
-      "snapshot_count": 780
+      "snapshot_count": 781
     },
     {
       "hour": 12,
@@ -2365,13 +2365,13 @@
     {
       "weekday": 6,
       "rate_per_hour": 28.81,
-      "median_rate_per_hour": 29.7,
-      "interval_count": 1127,
-      "advance_total": 5246,
-      "duration_seconds": 655505,
+      "median_rate_per_hour": 29.73,
+      "interval_count": 1128,
+      "advance_total": 5251,
+      "duration_seconds": 656105,
       "median_waitings_count": 10,
       "max_waitings_count": 69,
-      "snapshot_count": 1774
+      "snapshot_count": 1775
     }
   ]
 }
